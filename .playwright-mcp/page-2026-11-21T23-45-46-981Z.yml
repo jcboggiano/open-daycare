@@ -1,0 +1,86 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e122]:
+    - complementary [ref=f3e123]:
+      - link "OpenDayCare Sun Room" [ref=f3e124] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f3e129]:
+          - generic [ref=f3e130]: OpenDayCare
+          - generic [ref=f3e131]: Sun Room
+      - link "New post" [ref=f3e132] [cursor=pointer]:
+        - /url: "#"
+      - navigation [ref=f3e135]:
+        - link "Feed" [ref=f3e136] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=f3e139] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=f3e144] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=f3e147] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f3e152]:
+        - generic [ref=f3e153]: C
+        - generic [ref=f3e154]:
+          - generic [ref=f3e155]: Caro Giménez
+          - generic [ref=f3e156]: Teacher · Sun Room
+        - link "Log out" [ref=f3e157] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=f3e160]:
+      - generic [ref=f3e161]:
+        - generic [ref=f3e162]:
+          - generic [ref=f3e163]: DAYCARE · SUN ROOM
+          - heading "Hi, Caro" [level=1] [ref=f3e164]
+          - paragraph [ref=f3e165]: 12 children · Tuesday, Jun 17
+        - link "C Share a moment…" [ref=f3e166] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f3e167]: C
+          - generic [ref=f3e168]: Share a moment…
+        - generic [ref=f3e173]: POSTED TODAY
+        - generic [ref=f3e176]:
+          - article [ref=f3e177]:
+            - generic [ref=f3e178]:
+              - generic [ref=f3e179]: M
+              - generic [ref=f3e180]:
+                - generic [ref=f3e181]: Mateo
+                - generic [ref=f3e182]: 14:20 · posted by you
+              - generic [ref=f3e183]: ACHIEVEMENT
+            - generic [ref=f3e186]: "To: Mateo's family"
+            - paragraph [ref=f3e187]: He used the potty all by himself for the first time! He was so happy to tell everyone. A big step.
+            - generic [ref=f3e188]:
+              - generic [ref=f3e189]: "3"
+              - link "1" [ref=f3e192] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f3e195] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=f3e196]:
+            - generic [ref=f3e197]:
+              - generic [ref=f3e198]: M
+              - generic [ref=f3e199]:
+                - generic [ref=f3e200]: Mateo
+                - generic [ref=f3e201]: 09:40 · posted by you
+              - generic [ref=f3e202]: ACTIVITY
+            - generic [ref=f3e205]: "To: Mateo's family"
+            - paragraph [ref=f3e206]: We painted with tempera this morning. Mateo chose blue for everything and focused hard on mixing colors.
+            - link "Photo · painting with tempera" [ref=f3e207] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f3e213]:
+              - generic [ref=f3e214]: "5"
+              - link "2" [ref=f3e217] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f3e220] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=f3e221]:
+            - generic [ref=f3e222]:
+              - generic [ref=f3e226]:
+                - generic [ref=f3e227]: General announcement
+                - generic [ref=f3e228]: 07:50 · posted by you
+              - generic [ref=f3e229]: ANNOUNCEMENT
+            - generic [ref=f3e232]: "To: the whole room"
+            - paragraph [ref=f3e233]: On Friday morning we're going to the park. Remember to send a cap and a small bottle of water.
+            - generic [ref=f3e234]:
+              - generic [ref=f3e235]: "8"
+              - link "0" [ref=f3e238] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f3e241] [cursor=pointer]:
+                - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=f3e117] [cursor=pointer]
+  - alert [ref=f3e121]: Hi, Caro

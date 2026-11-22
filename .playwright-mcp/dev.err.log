@@ -1,0 +1,39 @@
+Node.js fs rename failed after 101 retries with error Error: EPERM: operation not permitted, rename 'D:\Documentos-jboggiano\Toshiba\Online courses\OpenCode\Proyectos\006 open daycare\.next\dev\server\app-paths-manifest.json.tmp.0756yy73n05d' -> 'D:\Documentos-jboggiano\Toshiba\Online courses\OpenCode\Proyectos\006 open daycare\.next\dev\server\app-paths-manifest.json'
+⨯ Error: EPERM: operation not permitted, rename 'D:\Documentos-jboggiano\Toshiba\Online courses\OpenCode\Proyectos\006 open daycare\.next\dev\server\app-paths-manifest.json.tmp.0756yy73n05d' -> 'D:\Documentos-jboggiano\Toshiba\Online courses\OpenCode\Proyectos\006 open daycare\.next\dev\server\app-paths-manifest.json'
+    at ignore-listed frames {
+  errno: -4048,
+  code: 'EPERM',
+  syscall: 'rename',
+  path: 'D:\\Documentos-jboggiano\\Toshiba\\Online courses\\OpenCode\\Proyectos\\006 open daycare\\.next\\dev\\server\\app-paths-manifest.json.tmp.0756yy73n05d',
+  dest: 'D:\\Documentos-jboggiano\\Toshiba\\Online courses\\OpenCode\\Proyectos\\006 open daycare\\.next\\dev\\server\\app-paths-manifest.json'
+}
+⨯ ./node_modules/scheduler/index.js:6:20
+Error: Module not found: Can't resolve './cjs/scheduler.development.js'
+
+
+Import trace:
+  Browser:
+    ./node_modules/scheduler/index.js
+    ./node_modules/react-dom/cjs/react-dom-client.development.js
+    ./node_modules/react-dom/client.js
+    ./node_modules/next/dist/client/index.js
+    ./node_modules/next/dist/client/next-dev-turbopack.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+⨯ ./node_modules/scheduler/index.js:6:20
+Error: Module not found: Can't resolve './cjs/scheduler.development.js'
+
+
+Import trace:
+  Browser:
+    ./node_modules/scheduler/index.js
+    ./node_modules/react-dom/cjs/react-dom-client.development.js
+    ./node_modules/react-dom/client.js
+    ./node_modules/next/dist/client/index.js
+    ./node_modules/next/dist/client/next-dev-turbopack.js
+
+https://nextjs.org/docs/messages/module-not-found
+
+

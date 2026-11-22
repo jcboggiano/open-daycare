@@ -1,0 +1,59 @@
+<!-- BEGIN:nextjs-agent-rules -->
+
+## This is NOT the Next.js you know
+
+This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` (resolved from this file's directory; in monorepos the `next` package may not be visible from the repo root) before writing any code. Heed deprecation notices.
+
+This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
+
+<!-- END:nextjs-agent-rules -->
+
+# OpenDayCare
+
+Daycare management app with two roles (staff / familia). Built with Next.js App Router; the UI is implemented from the static design mockups in `references/`, not invented from scratch.
+
+## Commands
+
+Use `npm` (lockfile: `package-lock.json`).
+
+- `npm run dev` — dev server (Turbopack) on http://localhost:3000
+- `npm run build` / `npm start` — production build / serve
+- `npx tsc --noEmit` — typecheck (passes; there is no `typecheck` script)
+- `npx eslint app` — lint the app (passes)
+- `npm run lint` — **currently fails**: the flat config also lints the generated mockup runtime `references/pantallas/support.js` (2 errors). This is not caused by app code. Scope to `npx eslint app`, or add `references/**` to the ignores in `eslint.config.mjs` first.
+- No test framework or test script exists yet.
+
+## Stack quirks
+
+- Next.js 16.4.6 + React 19.3, App Router. This is newer than most training data — read `node_modules/next/dist/docs/` before using APIs. Typed routes are on (e.g. `LayoutProps<"/">`).
+- `next.config.ts` enables `cacheComponents`, `partialPrefetching`, and `experimental.agentFeedback`; the bundler is Turbopack.
+- Tailwind CSS v4 is wired through a **Turbopack loader** (`@tailwindcss/turbopack`), not PostCSS. There is no `postcss.config`. Styles live in `app/globals.css` (`@import "tailwindcss"` + `@theme inline`); do not add a PostCSS config.
+
+## Design references (source of truth for UI)
+
+- `references/pantallas/*.dc.html` — self-contained HTML mockups for every screen (staff and family). Open in a browser.
+- `references/screenshots/*.png` — rendered screenshots of those mockups.
+- `references/pantallas/support.js` — generated runtime for the mockups. Do not edit, lint-fix, or refactor it.
+- UI copy is Spanish (Rioplatense): "Niños", "familia de Mateo", etc. Keep it consistent.
+
+## Spec-driven workflow
+
+- Skills: `.agents/skills/spec` and `.agents/skills/spec-impl`.
+- Large feature → run `/spec` first; it writes `specs/NN-slug.md` in state `Draft`. A human flips it to `Approved`.
+- Implement only approved specs with `/spec-impl NN-slug` (creates branch `spec-NN-slug`, pauses after each step).
+- Verify an implemented spec with `/verify-spec specs/NN-slug.md` (`.opencode/command/verify-spec.md`); it runs the `spec-verifier` agent at `.opencode/agent/spec-verifier.md`.
+- `spec-verifier` checks every acceptance criterion against the real code, commands and browser, rewrites non-boolean criteria, marks only verified `[x]`, and may edit **only** the `## Criterios de aceptación` section of `specs/*.md`. It never changes source code, config, mockups or screenshots.
+- Specs live in `specs/` (e.g. `01-feed-home.md`); config in `specs/.spec-config.yml`.
+
+## MCPs
+
+- Playwright: write screenshots and any Playwright output to `.playwright-mcp/`.
+- Context7: use it for up-to-date framework/library docs instead of guessing.
+
+
+## Spec Driven Development - Skills
+- /spec usaremos esta habilidad para crear las especificaciones
+- /spec-impl usaremos esta habilidad para crear la implementación de las especificaciones
+
+## Reglas de codigo
+- Usar codigo limpio, nombres, funciones, variables, etc.  en ingles. 

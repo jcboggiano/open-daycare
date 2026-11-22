@@ -1,0 +1,94 @@
+- generic [ref=f9e1]:
+  - generic [ref=f9e2]:
+    - complementary [ref=f9e3]:
+      - link "OpenDayCare Sun Room" [ref=f9e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f9e9]:
+          - generic [ref=f9e10]: OpenDayCare
+          - generic [ref=f9e11]: Sun Room
+      - link "New post" [ref=f9e12] [cursor=pointer]:
+        - /url: "#"
+      - navigation [ref=f9e15]:
+        - link "Feed" [ref=f9e16] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=f9e19] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=f9e24] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=f9e27] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f9e32]:
+        - generic [ref=f9e33]: C
+        - generic [ref=f9e34]:
+          - generic [ref=f9e35]: Caro Giménez
+          - generic [ref=f9e36]: Teacher · Sun Room
+        - link "Log out" [ref=f9e37] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=f9e40]:
+      - generic [ref=f9e41]:
+        - generic [ref=f9e42]:
+          - generic [ref=f9e43]:
+            - generic [ref=f9e44]: MANAGEMENT
+            - heading "Children" [level=1] [ref=f9e45]
+          - link "Add child" [active] [ref=f9e46] [cursor=pointer]:
+            - /url: "#"
+        - textbox "Search children" [ref=f9e53]:
+          - /placeholder: Search children…
+          - text: mateo
+        - generic [ref=f9e54]:
+          - generic [ref=f9e55]: SUN ROOM
+          - generic [ref=f9e56]: 8 children
+        - generic [ref=f9e58]:
+          - link "M Mateo Fernández 3 years · 2 parents linked PEANUT" [ref=f9e59] [cursor=pointer]:
+            - /url: /children/mateo
+            - generic [ref=f9e60]: M
+            - generic [ref=f9e61]:
+              - generic [ref=f9e62]: Mateo Fernández
+              - generic [ref=f9e63]: 3 years · 2 parents linked
+            - generic [ref=f9e64]: PEANUT
+          - link "S Sofía Méndez 2 years · 1 parent linked" [ref=f9e65] [cursor=pointer]:
+            - /url: /children/sofia
+            - generic [ref=f9e66]: S
+            - generic [ref=f9e67]:
+              - generic [ref=f9e68]: Sofía Méndez
+              - generic [ref=f9e69]: 2 years · 1 parent linked
+          - link "B Benjamín Ruiz 3 years · 2 parents linked" [ref=f9e72] [cursor=pointer]:
+            - /url: /children/benjamin
+            - generic [ref=f9e73]: B
+            - generic [ref=f9e74]:
+              - generic [ref=f9e75]: Benjamín Ruiz
+              - generic [ref=f9e76]: 3 years · 2 parents linked
+          - link "V Valentina Soto 2 years · no parents linked LINK" [ref=f9e79] [cursor=pointer]:
+            - /url: /children/valentina
+            - generic [ref=f9e80]: V
+            - generic [ref=f9e81]:
+              - generic [ref=f9e82]: Valentina Soto
+              - generic [ref=f9e83]: 2 years · no parents linked
+            - generic [ref=f9e84]: LINK
+          - link "T Tomás Díaz 3 years · 1 parent linked LACTOSE" [ref=f9e85] [cursor=pointer]:
+            - /url: /children/tomas
+            - generic [ref=f9e86]: T
+            - generic [ref=f9e87]:
+              - generic [ref=f9e88]: Tomás Díaz
+              - generic [ref=f9e89]: 3 years · 1 parent linked
+            - generic [ref=f9e90]: LACTOSE
+          - link "E Emma Castro 2 years · 1 parent linked" [ref=f9e91] [cursor=pointer]:
+            - /url: /children/emma
+            - generic [ref=f9e92]: E
+            - generic [ref=f9e93]:
+              - generic [ref=f9e94]: Emma Castro
+              - generic [ref=f9e95]: 2 years · 1 parent linked
+          - link "L Lucas Romero 3 years · 1 parent linked" [ref=f9e98] [cursor=pointer]:
+            - /url: /children/lucas
+            - generic [ref=f9e99]: L
+            - generic [ref=f9e100]:
+              - generic [ref=f9e101]: Lucas Romero
+              - generic [ref=f9e102]: 3 years · 1 parent linked
+          - link "O Olivia Vega 2 years · 1 parent linked" [ref=f9e105] [cursor=pointer]:
+            - /url: /children/olivia
+            - generic [ref=f9e106]: O
+            - generic [ref=f9e107]:
+              - generic [ref=f9e108]: Olivia Vega
+              - generic [ref=f9e109]: 2 years · 1 parent linked
+  - button "Open Next.js Dev Tools" [ref=f9e117] [cursor=pointer]
+  - alert [ref=f9e121]

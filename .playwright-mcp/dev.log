@@ -1,0 +1,2988 @@
+
+> open-daycare@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.34:3000
+✓ Ready in 1727ms
+✓ Running next.config.ts took 162ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+ GET /children 200 in 1808ms (next.js: 795ms, application-code: 1012ms)
+ GET /children 200 in 178ms (next.js: 9ms, application-code: 170ms)
+ GET /children/mateo 200 in 2.0s (next.js: 56ms, generate-params: 1741ms, application-code: 214ms)
+Error: Route "/children/[id]": Next.js encountered URL data during prerendering or a navigation.
+
+`params` or `searchParams` accessed outside of `<Suspense>` may prevent the navigation from being instant, leading to a slower user experience.
+
+Ways to fix this:
+  - [stream] Provide a placeholder with `<Suspense fallback={...}>` around the data access
+  - [block] Set `export const instant = false` to allow a blocking route
+
+Learn more: https://nextjs.org/docs/messages/instant-shell-url-data
+    at ChildProfilePage (app\children\[id]\page.tsx:17:30)
+  15 |   props: PageProps<"/children/[id]">,
+  16 | ) {
+> 17 |   const { id } = await props.params;
+     |                              ^
+  18 |   const child = getChildById(id);
+  19 |
+  20 |   if (!child) {
+ GET /children 200 in 219ms (next.js: 7ms, application-code: 213ms)
+ GET /children/valentina 200 in 214ms (next.js: 7ms, generate-params: 34ms, application-code: 173ms)
+Error: Route "/children/[id]": Next.js encountered URL data during prerendering or a navigation.
+
+`params` or `searchParams` accessed outside of `<Suspense>` may prevent the navigation from being instant, leading to a slower user experience.
+
+Ways to fix this:
+  - [stream] Provide a placeholder with `<Suspense fallback={...}>` around the data access
+  - [block] Set `export const instant = false` to allow a blocking route
+
+Learn more: https://nextjs.org/docs/messages/instant-shell-url-data
+    at ChildProfilePage (app\children\[id]\page.tsx:17:30)
+  15 |   props: PageProps<"/children/[id]">,
+  16 | ) {
+> 17 |   const { id } = await props.params;
+     |                              ^
+  18 |   const child = getChildById(id);
+  19 |
+  20 |   if (!child) {
+ GET /children 200 in 141ms (next.js: 6ms, application-code: 135ms)
+ GET /children/olivia 200 in 198ms (next.js: 4ms, generate-params: 23ms, application-code: 170ms)
+Error: Route "/children/[id]": Next.js encountered URL data during prerendering or a navigation.
+
+`params` or `searchParams` accessed outside of `<Suspense>` may prevent the navigation from being instant, leading to a slower user experience.
+
+Ways to fix this:
+  - [stream] Provide a placeholder with `<Suspense fallback={...}>` around the data access
+  - [block] Set `export const instant = false` to allow a blocking route
+
+Learn more: https://nextjs.org/docs/messages/instant-shell-url-data
+    at ChildProfilePage (app\children\[id]\page.tsx:17:30)
+  15 |   props: PageProps<"/children/[id]">,
+  16 | ) {
+> 17 |   const { id } = await props.params;
+     |                              ^
+  18 |   const child = getChildById(id);
+  19 |
+  20 |   if (!child) {
+ GET /children 200 in 148ms (next.js: 3ms, application-code: 145ms)
+✓ Compiled in 58ms
+ GET /children 200 in 176ms (next.js: 8ms, application-code: 169ms)
+✓ Compiled in 108ms
+ GET /children 200 in 157ms (next.js: 5ms, application-code: 152ms)
+ GET /children/mateo 200 in 256ms (next.js: 5ms, generate-params: 22ms, application-code: 229ms)
+ GET /children 200 in 264ms (next.js: 5ms, application-code: 258ms)
+ GET /children/mateo 200 in 128ms (next.js: 4ms, generate-params: 23ms, application-code: 101ms)
+ GET /children 200 in 118ms (next.js: 5ms, application-code: 112ms)
+ GET / 200 in 75ms (next.js: 14ms, application-code: 61ms)
+ GET /children 200 in 76ms (next.js: 2.0ms, application-code: 74ms)
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+✓ Compiled in 63ms
+ GET /children 200 in 122ms (next.js: 7ms, application-code: 116ms)
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:61:11
+Error: Expected '</', got 'jsx text'
+  59 |         </svg>
+  60 |         New post
+> 61 |       </a>
+     |           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 62 |
+     | ^
+> 63 |       <nav className="flex flex-col gap-1 flex-1">
+     | ^^^^^^
+  64 |         <Link href="/" className={navClass("feed")}>
+  65 |           <svg
+  66 |             width="19"
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+✓ Compiled in 87ms
+ GET /children 200 in 138ms (next.js: 8ms, application-code: 131ms)
+✓ Compiled in 166ms
+ GET /children 200 in 328ms (next.js: 20ms, application-code: 308ms)
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+✓ Compiled in 55ms
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+[browser] ./components/Sidebar.tsx:166:15
+Error: Expected '</', got 'jsx text'
+  164 |               <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9" />
+  165 |             </svg>
+> 166 |           </a>
+      |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+> 167 |         </div>
+      | ^^^^^^^^
+  168 |       </div>
+  169 |     </aside>
+  170 |   );
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Server Component:
+    ./components/Sidebar.tsx
+    ./app/children/page.tsx 
+ GET /children 200 in 336ms (next.js: 6ms, application-code: 331ms)
+ GET /children 200 in 165ms (next.js: 1.8ms, application-code: 163ms)
+ GET / 200 in 122ms (next.js: 4ms, application-code: 118ms)
+ GET /children 200 in 61ms (next.js: 1.7ms, application-code: 59ms)
+ GET /children 200 in 121ms (next.js: 1.5ms, application-code: 120ms)
+ GET /children 200 in 104ms (next.js: 5ms, application-code: 100ms)
+ GET /children/mateo 200 in 187ms (next.js: 5ms, generate-params: 18ms, application-code: 164ms)
+ GET /children 200 in 88ms (next.js: 3ms, application-code: 85ms)
+ GET /children/sofia 200 in 99ms (next.js: 5ms, generate-params: 14ms, application-code: 80ms)
+ GET / 200 in 129ms (next.js: 3ms, application-code: 126ms)
+ GET /children 200 in 129ms (next.js: 1.2ms, application-code: 127ms)
+ GET /children 200 in 91ms (next.js: 1.9ms, application-code: 89ms)
+ GET /children/mateo 200 in 286ms (next.js: 1.3ms, generate-params: 17ms, application-code: 269ms)
+ GET /children/mateo 200 in 135ms (next.js: 3ms, generate-params: 16ms, application-code: 116ms)
+ GET /children 200 in 88ms (next.js: 1.1ms, application-code: 87ms)
+ GET /children 200 in 171ms (next.js: 7ms, application-code: 164ms)

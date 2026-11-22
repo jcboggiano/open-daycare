@@ -1,0 +1,58 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e216]:
+    - complementary [ref=f6e217]:
+      - link "OpenDayCare Sun Room" [ref=f6e218] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f6e223]:
+          - generic [ref=f6e224]: OpenDayCare
+          - generic [ref=f6e225]: Sun Room
+      - link "New post" [ref=f6e226] [cursor=pointer]:
+        - /url: "#"
+      - navigation [ref=f6e229]:
+        - link "Feed" [ref=f6e230] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=f6e233] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=f6e238] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=f6e241] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f6e246]:
+        - generic [ref=f6e247]: C
+        - generic [ref=f6e248]:
+          - generic [ref=f6e249]: Caro Giménez
+          - generic [ref=f6e250]: Teacher · Sun Room
+        - link "Log out" [ref=f6e251] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=f6e254]:
+      - generic [ref=f6e255]:
+        - link "Back to Children" [ref=f6e256] [cursor=pointer]:
+          - /url: /children
+        - generic [ref=f6e259]:
+          - generic [ref=f6e260]:
+            - generic [ref=f6e261]:
+              - generic [ref=f6e262]: S
+              - generic [ref=f6e263]:
+                - heading "Sofía Méndez" [level=1] [ref=f6e264]
+                - paragraph [ref=f6e265]: 2 years · Room
+              - link "Edit" [ref=f6e266] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f6e267]:
+              - generic [ref=f6e268]:
+                - generic [ref=f6e269]: Date of birth
+                - generic [ref=f6e270]: —
+              - generic [ref=f6e271]:
+                - generic [ref=f6e272]: Room
+                - generic [ref=f6e273]: —
+              - generic [ref=f6e274]:
+                - generic [ref=f6e275]: Admission
+                - generic [ref=f6e276]: —
+          - generic [ref=f6e277]:
+            - link "Day summary" [ref=f6e278] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f6e282]:
+              - generic [ref=f6e283]: LINKED PARENTS
+              - link "Link another parent" [ref=f6e285] [cursor=pointer]:
+                - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=f6e101] [cursor=pointer]
+  - alert [ref=f6e105]: Sofía Méndez
