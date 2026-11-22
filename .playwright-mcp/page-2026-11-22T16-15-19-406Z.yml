@@ -1,0 +1,25 @@
+- generic [ref=f6e4]:
+  - generic [ref=f6e5]:
+    - generic [ref=f6e8]: OpenDayCare
+    - generic [ref=f6e14]:
+      - heading "El día de cada niño, compartido con su familia." [level=1] [ref=f6e15]: El día de cada niño,compartido con su familia.
+      - paragraph [ref=f6e16]: Publicá momentos, gestioná las salas y mantené a las familias cerca, desde un solo lugar.
+    - generic [ref=f6e17]: 🌿 Guardería Sala Soles
+  - generic [ref=f6e19]:
+    - heading "Iniciar sesión" [level=2] [ref=f6e20]
+    - paragraph [ref=f6e21]: Ingresá para ver el día de hoy.
+    - generic [ref=f6e22]: INGRESO COMO
+    - generic [ref=f6e23]:
+      - button "Personal" [ref=f6e24] [cursor=pointer]
+      - button "Familia" [ref=f6e29] [cursor=pointer]
+    - generic [ref=f6e33]: EMAIL
+    - textbox [ref=f6e34]: caro@opendaycare.com
+    - generic [ref=f6e35]: CONTRASEÑA
+    - textbox "••••••••" [ref=f6e36]
+    - generic [ref=f6e37]: ¿Olvidaste tu contraseña?
+    - link "Iniciar sesión" [ref=f6e38] [cursor=pointer]:
+      - /url: feed.dc.html
+    - paragraph [ref=f6e39]:
+      - text: ¿Te invitó la guardería?
+      - link "Activá tu cuenta" [ref=f6e40] [cursor=pointer]:
+        - /url: activar-cuenta.dc.html
