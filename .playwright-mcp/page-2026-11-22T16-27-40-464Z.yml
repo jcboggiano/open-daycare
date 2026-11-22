@@ -1,0 +1,86 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e76]:
+    - complementary [ref=f12e77]:
+      - link "OpenDayCare Sun Room" [ref=f12e78] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f12e83]:
+          - generic [ref=f12e84]: OpenDayCare
+          - generic [ref=f12e85]: Sun Room
+      - link "New post" [ref=f12e86] [cursor=pointer]:
+        - /url: "#"
+      - navigation [ref=f12e89]:
+        - link "Feed" [ref=f12e90] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=f12e93] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=f12e98] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=f12e101] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f12e106]:
+        - generic [ref=f12e107]: C
+        - generic [ref=f12e108]:
+          - generic [ref=f12e109]: Caro Giménez
+          - generic [ref=f12e110]: Teacher · Sun Room
+        - link "Log out" [ref=f12e111] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=f12e114]:
+      - generic [ref=f12e115]:
+        - generic [ref=f12e116]:
+          - generic [ref=f12e117]: DAYCARE · SUN ROOM
+          - heading "Hi, Caro" [level=1] [ref=f12e118]
+          - paragraph [ref=f12e119]: 12 children · Tuesday, Jun 17
+        - link "C Share a moment…" [ref=f12e120] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f12e121]: C
+          - generic [ref=f12e122]: Share a moment…
+        - generic [ref=f12e127]: POSTED TODAY
+        - generic [ref=f12e130]:
+          - article [ref=f12e131]:
+            - generic [ref=f12e132]:
+              - generic [ref=f12e133]: M
+              - generic [ref=f12e134]:
+                - generic [ref=f12e135]: Mateo
+                - generic [ref=f12e136]: 14:20 · posted by you
+              - generic [ref=f12e137]: ACHIEVEMENT
+            - generic [ref=f12e140]: "To: Mateo's family"
+            - paragraph [ref=f12e141]: He used the potty all by himself for the first time! He was so happy to tell everyone. A big step.
+            - generic [ref=f12e142]:
+              - generic [ref=f12e143]: "3"
+              - link "1" [ref=f12e146] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f12e149] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=f12e150]:
+            - generic [ref=f12e151]:
+              - generic [ref=f12e152]: M
+              - generic [ref=f12e153]:
+                - generic [ref=f12e154]: Mateo
+                - generic [ref=f12e155]: 09:40 · posted by you
+              - generic [ref=f12e156]: ACTIVITY
+            - generic [ref=f12e159]: "To: Mateo's family"
+            - paragraph [ref=f12e160]: We painted with tempera this morning. Mateo chose blue for everything and focused hard on mixing colors.
+            - link "Photo · painting with tempera" [ref=f12e161] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f12e167]:
+              - generic [ref=f12e168]: "5"
+              - link "2" [ref=f12e171] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f12e174] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=f12e175]:
+            - generic [ref=f12e176]:
+              - generic [ref=f12e180]:
+                - generic [ref=f12e181]: General announcement
+                - generic [ref=f12e182]: 07:50 · posted by you
+              - generic [ref=f12e183]: ANNOUNCEMENT
+            - generic [ref=f12e186]: "To: the whole room"
+            - paragraph [ref=f12e187]: On Friday morning we're going to the park. Remember to send a cap and a small bottle of water.
+            - generic [ref=f12e188]:
+              - generic [ref=f12e189]: "8"
+              - link "0" [ref=f12e192] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f12e195] [cursor=pointer]:
+                - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=f12e71] [cursor=pointer]
+  - alert [ref=f12e75]: Hi, Caro

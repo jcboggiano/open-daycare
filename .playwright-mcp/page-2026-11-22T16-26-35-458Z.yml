@@ -1,0 +1,24 @@
+- generic [active] [ref=f11e1]:
+  - main [ref=f11e45]:
+    - generic [ref=f11e46]:
+      - generic [ref=f11e49]: OpenDayCare
+      - generic [ref=f11e56]:
+        - heading "Every child's day, shared with their family." [level=1] [ref=f11e57]
+        - paragraph [ref=f11e58]: Post moments, manage rooms and keep families close, all in one place.
+      - generic [ref=f11e59]: Sun Room Daycare
+    - generic [ref=f11e61]:
+      - heading "Sign in" [level=2] [ref=f11e62]
+      - paragraph [ref=f11e63]: Log in to see today.
+      - generic [ref=f11e64]: EMAIL
+      - textbox [ref=f11e65]: caro@opendaycare.com
+      - generic [ref=f11e66]: PASSWORD
+      - textbox "••••••••" [ref=f11e67]
+      - generic [ref=f11e68]: Forgot your password?
+      - link "Sign in" [ref=f11e69] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f11e70]:
+        - text: Invited by the daycare?
+        - link "Activate your account" [ref=f11e71] [cursor=pointer]:
+          - /url: /activate
+  - button "Open Next.js Dev Tools" [ref=f11e72] [cursor=pointer]
+  - alert [ref=f11e44]: Every child's day, shared with their family.

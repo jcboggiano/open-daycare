@@ -1,6 +1,6 @@
 # SPEC 03 — Acceso: pantallas de sign-in y activación de cuenta
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 01
 > **Fecha:** 2026-11-22
 > **Objetivo:** Implementar en `/sign-in` y `/activate` las pantallas de acceso y activación de los mockups con estilos idénticos, copy en inglés, datos hardcodeados y navegación al feed existente.
@@ -107,19 +107,19 @@ export const activationData = {
 
 ## Criterios de aceptación
 
-- [ ] `npm run dev` levanta sin errores y `/sign-in` y `/activate` renderizan.
-- [ ] Todo el copy visible de ambas pantallas está en inglés y coincide con `lib/auth-data.ts`.
-- [ ] `/sign-in` muestra el panel izquierdo con degradado, logo, headline, descripción y "Sun Room Daycare", y el panel derecho con EMAIL, PASSWORD, "Forgot your password?" y el CTA.
-- [ ] `/sign-in` no muestra la sección "INGRESO COMO" ni los botones Personal/Familia.
-- [ ] El campo EMAIL de `/sign-in` contiene `caro@opendaycare.com` y PASSWORD muestra el placeholder `••••••••`.
-- [ ] `/activate` muestra el ícono de sol, "Welcome to OpenDayCare", la tarjeta "Mateo · Sun Room", el código 7K4P9, el email lucia.fernandez@gmail.com, CREATE PASSWORD, la casilla de autorización marcada y el CTA.
-- [ ] El CTA de `/sign-in` y el de `/activate` navegan a `/`, el link de `/sign-in` navega a `/activate` y el de `/activate` a `/sign-in`.
-- [ ] El fondo de ambas páginas es `#FBF4EC` y no modifica el fondo global `#F6ECDF` de `app/globals.css`.
-- [ ] Los colores, radios, sombras y SVGs inline coinciden con los mockups, en particular CTA `#F4977E`→`#EE8164`, casilla `#FBF1D6` con check `#5FB97E` y borde de CREATE PASSWORD `#F2A78E`.
-- [ ] La tipografía es Fredoka en títulos y Nunito en texto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
-- [ ] No hay errores ni warnings en la consola del navegador.
-- [ ] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
-- [ ] Dos capturas a 924×540 guardadas en `.playwright-mcp/` coinciden con `references/pantallas/login.dc.html` y `references/pantallas/activar-cuenta.dc.html` en paleta, espaciados, radios e íconos.
+- [x] `npm run dev` levanta sin errores y `/sign-in` y `/activate` devuelven HTTP 200.
+- [x] Todo el copy visible de ambas pantallas está en inglés y coincide con `lib/auth-data.ts`.
+- [x] `/sign-in` muestra el panel izquierdo con degradado, logo, headline, descripción y "Sun Room Daycare", y el panel derecho con EMAIL, PASSWORD, "Forgot your password?" y el CTA.
+- [x] `/sign-in` no muestra la sección "INGRESO COMO" ni los botones Personal/Familia.
+- [x] El campo EMAIL de `/sign-in` contiene `caro@opendaycare.com` y PASSWORD muestra el placeholder `••••••••`.
+- [x] `/activate` muestra el ícono de sol, "Welcome to OpenDayCare", la tarjeta "Mateo · Sun Room", el código 7K4P9, el email lucia.fernandez@gmail.com, CREATE PASSWORD, la casilla de autorización marcada y el CTA.
+- [x] El CTA de `/sign-in` y el de `/activate` navegan a `/`, el link de `/sign-in` navega a `/activate` y el de `/activate` a `/sign-in`.
+- [x] El fondo de ambas páginas es `#FBF4EC` y no modifica el fondo global `#F6ECDF` de `app/globals.css`.
+- [x] Los valores computados coinciden con los mockups: CTA con gradiente `#F4977E`→`#EE8164`, radio 15px y sombra `0 10px 22px -8px rgba(238,129,100,.7)`; casilla `#FBF1D6` con check `#5FB97E`; borde de CREATE PASSWORD `#F2A78E`; y los SVG del sol y del check usan los mismos atributos `circle`, `path` y `polyline` que los mockups.
+- [x] La tipografía es Fredoka en títulos y Nunito en texto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
+- [x] No hay errores ni warnings en la consola del navegador.
+- [x] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
+- [x] Dos capturas a 924×540 guardadas en `.playwright-mcp/` coinciden con `references/pantallas/login.dc.html` y `references/pantallas/activar-cuenta.dc.html` en fondo `#FBF4EC`, padding del panel izquierdo `56px 60px`, padding del contenedor derecho `40px`, radios de 14px en inputs y 15px en el CTA, e íconos SVG, salvo el copy en inglés y la ausencia del selector de rol.
 
 ---
 

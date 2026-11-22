@@ -1,0 +1,31 @@
+- generic [active] [ref=f11e1]:
+  - main [ref=f11e2]:
+    - generic [ref=f11e3]:
+      - heading "Welcome to OpenDayCare" [level=1] [ref=f11e10]
+      - paragraph [ref=f11e11]: You were invited to follow your child's day. Create your password to activate the account.
+      - generic [ref=f11e12]:
+        - generic [ref=f11e13]: M
+        - generic [ref=f11e14]:
+          - generic [ref=f11e15]: You were invited to follow
+          - generic [ref=f11e16]: Mateo · Sun Room
+      - generic [ref=f11e17]: INVITATION CODE
+      - textbox [ref=f11e18]: 7K4P9
+      - generic [ref=f11e19]: EMAIL
+      - textbox [ref=f11e20]: lucia.fernandez@gmail.com
+      - generic [ref=f11e21]: CREATE PASSWORD
+      - textbox "••••••••" [ref=f11e22]
+      - generic [ref=f11e23] [cursor=pointer]: I authorize the daycare to take and share photos of my child in the app.
+      - link "Activate my account" [ref=f11e28] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f11e29]:
+        - text: Already have an account?
+        - link "Sign in" [ref=f11e30] [cursor=pointer]:
+          - /url: /sign-in
+  - button "Open Next.js Dev Tools" [ref=f11e36] [cursor=pointer]:
+    - generic [ref=f11e39]:
+      - text: Compiling
+      - generic [ref=f11e40]:
+        - generic [ref=f11e41]: .
+        - generic [ref=f11e42]: .
+        - generic [ref=f11e43]: .
+  - alert [ref=f11e44]
