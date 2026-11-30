@@ -1,6 +1,6 @@
 # SPEC 04 — Alta de niño: modal desde el listado de Children
 
-> **Estado:** Approved
+> **Estado:** Implementado
 > **Depende de:** SPEC 02
 > **Fecha:** 2026-11-29
 > **Objetivo:** Abrir desde el botón "Add child" de `/children` un modal de registro de niño con los campos del mockup `agregar-nino.dc.html`, validación de campos obligatorios y cierre sin persistencia.
