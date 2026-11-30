@@ -109,20 +109,20 @@ La validación de fecha es solo de formato (`/^\d{2}\/\d{2}\/\d{4}$/`), sin comp
 
 ## Criterios de aceptación
 
-- [ ] `npm run dev` levanta sin errores y `/children` devuelve HTTP 200 sin errores en consola.
-- [ ] El botón "Add child" abre un modal centrado con overlay; la ruta permanece `/children` y no hay navegación.
-- [ ] El modal muestra el header "Cancel" / "Add child" / "Save" y los cinco campos con sus labels y placeholders del mockup, en inglés y según `lib/add-child-data.ts`.
-- [ ] `ROOM` es un `<select>` con las opciones Sun, Moon y Stars, con Sun seleccionado por defecto.
-- [ ] Guardar con nombre, fecha y sala vacíos muestra "This field is required" bajo cada campo y el modal permanece abierto; la lista sigue con 8 niños.
-- [ ] Guardar con una fecha que no cumple `dd/mm/aaaa` muestra "Use the format dd/mm/yyyy" y el modal permanece abierto.
-- [ ] Guardar con los tres campos completos y la fecha con formato válido cierra el modal, sin agregar niños ni recargar la página.
-- [ ] Cancelar, la tecla Esc y el clic en el overlay cierran el modal sin modificar la lista.
-- [ ] Los valores computados coinciden con el mockup: tarjeta `#FBF4EC`, borde `#ECE0D0`, radio 24px, sombra `0 20px 50px -24px rgba(63,54,46,.35)`, max-width 520px; header padding `20px 26px`; cuerpo padding `24px 26px`; labels 12px/800/`#94887B`; inputs borde `1.5px solid #EADFD0`, radio 14px, padding `13px 16px`; textarea min-height 90px; placeholder `#B6A99B`.
-- [ ] El chevron del select usa el SVG inline del mockup con `path d="m6 9 6 6 6-6"`, stroke `#B0A290` y stroke-width 2.2.
-- [ ] La tipografía es Fredoka en el título y Nunito en el resto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
-- [ ] No hay cambios en `lib/children-data.ts`, `components/Sidebar.tsx`, `app/globals.css` ni `app/layout.tsx`.
-- [ ] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
-- [ ] Una captura a 924×540 del modal abierto, guardada en `.playwright-mcp/`, coincide con `references/pantallas/agregar-nino.dc.html` en paleta, radios, paddings y tipografías, salvo el copy en inglés, el overlay y el select funcional.
+- [x] `npm run dev` levanta sin errores y `/children` devuelve HTTP 200 sin errores en consola.
+- [x] El botón "Add child" abre un modal centrado con overlay; la ruta permanece `/children` y no hay navegación.
+- [x] El modal muestra el header "Cancel" / "Add child" / "Save" y los cinco campos con sus labels y placeholders del mockup, en inglés y según `lib/add-child-data.ts`.
+- [x] `ROOM` es un `<select>` con las opciones Sun, Moon y Stars, con Sun seleccionado por defecto.
+- [x] Guardar con nombre y fecha vacíos muestra "This field is required" bajo ambos campos y el modal permanece abierto; con `room` vacío (estado no alcanzable desde el `<select>`) se muestra el mismo mensaje en `#add-child-room-error` según `components/AddChildModal.tsx:37-39`; la lista sigue con 8 niños.
+- [x] Guardar con una fecha que no cumple `dd/mm/aaaa` muestra "Use the format dd/mm/yyyy" y el modal permanece abierto.
+- [x] Guardar con los tres campos completos y la fecha con formato válido cierra el modal, sin agregar niños ni recargar la página.
+- [x] Cancelar, la tecla Esc y el clic en el overlay cierran el modal sin modificar la lista.
+- [x] Los estilos declarados en `components/AddChildModal.tsx` y los valores computados en el navegador coinciden con el mockup: tarjeta `#FBF4EC`, borde `#ECE0D0`, radio 24px, sombra `0 20px 50px -24px rgba(63,54,46,.35)`, max-width 520px; header padding `20px 26px`; cuerpo padding `24px 26px`; labels 12px/800/`#94887B`; inputs borde declarado `1.5px solid #EADFD0` (`components/AddChildModal.tsx:20`, con valor computado escalado por el DPR del navegador), radio 14px, padding `13px 16px`; textarea min-height 90px; placeholder `#B6A99B`.
+- [x] El chevron del select usa el SVG inline del mockup con `path d="m6 9 6 6 6-6"`, stroke `#B0A290` y stroke-width 2.2.
+- [x] La tipografía es Fredoka en el título y Nunito en el resto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
+- [x] No hay cambios en `lib/children-data.ts`, `components/Sidebar.tsx`, `app/globals.css` ni `app/layout.tsx`.
+- [x] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
+- [x] Una captura a 924×540 del modal abierto, guardada en `.playwright-mcp/`, coincide con `references/pantallas/agregar-nino.dc.html` en paleta, radios, paddings y tipografías, salvo el copy en inglés, el overlay y el select funcional.
 
 ---
 

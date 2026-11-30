@@ -1,0 +1,121 @@
+- generic [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - complementary [ref=f7e3]:
+      - link "OpenDayCare Sun Room" [ref=f7e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f7e9]:
+          - generic [ref=f7e10]: OpenDayCare
+          - generic [ref=f7e11]: Sun Room
+      - link "New post" [ref=f7e12] [cursor=pointer]:
+        - /url: "#"
+      - navigation [ref=f7e15]:
+        - link "Feed" [ref=f7e16] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=f7e19] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=f7e24] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=f7e27] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f7e32]:
+        - generic [ref=f7e33]: C
+        - generic [ref=f7e34]:
+          - generic [ref=f7e35]: Caro Giménez
+          - generic [ref=f7e36]: Teacher · Sun Room
+        - link "Log out" [ref=f7e37] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=f7e40]:
+      - generic [ref=f7e41]:
+        - generic [ref=f7e42]:
+          - generic [ref=f7e43]:
+            - generic [ref=f7e44]: MANAGEMENT
+            - heading "Children" [level=1] [ref=f7e45]
+          - button "Add child" [ref=f7e46]
+          - dialog "Add child" [ref=f7e123]:
+            - generic [ref=f7e124]:
+              - button "Cancel" [ref=f7e125]
+              - generic [ref=f7e126]: Add child
+              - button "Save" [ref=f7e127]
+            - generic [ref=f7e128]:
+              - generic [ref=f7e129]:
+                - generic [ref=f7e130]: FULL NAME
+                - textbox "FULL NAME" [active] [ref=f7e131]:
+                  - /placeholder: E.g. Martina López
+              - generic [ref=f7e132]:
+                - generic [ref=f7e133]:
+                  - generic [ref=f7e134]: DATE OF BIRTH
+                  - textbox "DATE OF BIRTH" [ref=f7e135]:
+                    - /placeholder: dd/mm/yyyy
+                - generic [ref=f7e136]:
+                  - generic [ref=f7e137]: ROOM
+                  - combobox "ROOM" [ref=f7e138] [cursor=pointer]:
+                    - option "Sun" [selected]
+                    - option "Moon"
+                    - option "Stars"
+              - generic [ref=f7e139]:
+                - generic [ref=f7e140]: ALLERGIES (TAGS)
+                - textbox "ALLERGIES (TAGS)" [ref=f7e141]:
+                  - /placeholder: E.g. Peanut, Lactose
+              - generic [ref=f7e142]:
+                - generic [ref=f7e143]: MEDICAL NOTES
+                - textbox "MEDICAL NOTES" [ref=f7e144]:
+                  - /placeholder: Instructions, medication, contacts…
+        - textbox "Search children" [ref=f7e53]:
+          - /placeholder: Search children…
+        - generic [ref=f7e54]:
+          - generic [ref=f7e55]: SUN ROOM
+          - generic [ref=f7e56]: 8 children
+        - generic [ref=f7e58]:
+          - link "M Mateo Fernández 3 years · 2 parents linked PEANUT" [ref=f7e59] [cursor=pointer]:
+            - /url: /children/mateo
+            - generic [ref=f7e60]: M
+            - generic [ref=f7e61]:
+              - generic [ref=f7e62]: Mateo Fernández
+              - generic [ref=f7e63]: 3 years · 2 parents linked
+            - generic [ref=f7e64]: PEANUT
+          - link "S Sofía Méndez 2 years · 1 parent linked" [ref=f7e65] [cursor=pointer]:
+            - /url: /children/sofia
+            - generic [ref=f7e66]: S
+            - generic [ref=f7e67]:
+              - generic [ref=f7e68]: Sofía Méndez
+              - generic [ref=f7e69]: 2 years · 1 parent linked
+          - link "B Benjamín Ruiz 3 years · 2 parents linked" [ref=f7e72] [cursor=pointer]:
+            - /url: /children/benjamin
+            - generic [ref=f7e73]: B
+            - generic [ref=f7e74]:
+              - generic [ref=f7e75]: Benjamín Ruiz
+              - generic [ref=f7e76]: 3 years · 2 parents linked
+          - link "V Valentina Soto 2 years · no parents linked LINK" [ref=f7e79] [cursor=pointer]:
+            - /url: /children/valentina
+            - generic [ref=f7e80]: V
+            - generic [ref=f7e81]:
+              - generic [ref=f7e82]: Valentina Soto
+              - generic [ref=f7e83]: 2 years · no parents linked
+            - generic [ref=f7e84]: LINK
+          - link "T Tomás Díaz 3 years · 1 parent linked LACTOSE" [ref=f7e85] [cursor=pointer]:
+            - /url: /children/tomas
+            - generic [ref=f7e86]: T
+            - generic [ref=f7e87]:
+              - generic [ref=f7e88]: Tomás Díaz
+              - generic [ref=f7e89]: 3 years · 1 parent linked
+            - generic [ref=f7e90]: LACTOSE
+          - link "E Emma Castro 2 years · 1 parent linked" [ref=f7e91] [cursor=pointer]:
+            - /url: /children/emma
+            - generic [ref=f7e92]: E
+            - generic [ref=f7e93]:
+              - generic [ref=f7e94]: Emma Castro
+              - generic [ref=f7e95]: 2 years · 1 parent linked
+          - link "L Lucas Romero 3 years · 1 parent linked" [ref=f7e98] [cursor=pointer]:
+            - /url: /children/lucas
+            - generic [ref=f7e99]: L
+            - generic [ref=f7e100]:
+              - generic [ref=f7e101]: Lucas Romero
+              - generic [ref=f7e102]: 3 years · 1 parent linked
+          - link "O Olivia Vega 2 years · 1 parent linked" [ref=f7e105] [cursor=pointer]:
+            - /url: /children/olivia
+            - generic [ref=f7e106]: O
+            - generic [ref=f7e107]:
+              - generic [ref=f7e108]: Olivia Vega
+              - generic [ref=f7e109]: 2 years · 1 parent linked
+  - button "Open Next.js Dev Tools" [ref=f7e117] [cursor=pointer]
+  - alert [ref=f7e121]

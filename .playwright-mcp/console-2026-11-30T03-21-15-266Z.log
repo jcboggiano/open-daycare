@@ -12,3 +12,5 @@
 [  206506ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=O8_3sgUE7jUZ73jNUNGhE' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
 [  211538ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=O8_3sgUE7jUZ73jNUNGhE' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
 [  216558ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=O8_3sgUE7jUZ73jNUNGhE' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1ohys4wzsw--s._.js:16430
+[  614681ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:761
+[  614729ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_1bjkg68unqmjx._.js:761
