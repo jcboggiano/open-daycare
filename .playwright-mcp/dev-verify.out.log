@@ -16,3 +16,6 @@
  GET /children 200 in 121ms (next.js: 2.0ms, application-code: 119ms)
  GET /children 200 in 108ms (next.js: 7ms, application-code: 102ms)
  GET /children 200 in 100ms (next.js: 4ms, application-code: 97ms)
+ GET / 200 in 239ms (next.js: 19ms, application-code: 221ms)
+ GET /children 200 in 53ms (next.js: 5ms, application-code: 48ms)
+ GET /children 200 in 113ms (next.js: 1.6ms, application-code: 111ms)

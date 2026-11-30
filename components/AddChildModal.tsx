@@ -1,7 +1,13 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { addChildData, rooms, type Room } from "@/lib/add-child-data";
+import {
+  addChildData,
+  isValidDateFormat,
+  rooms,
+  type Room,
+} from "@/lib/add-child-data";
+import { createChild, type Child } from "@/lib/children-data";
 
 type AddChildFormState = {
   fullName: string;
@@ -12,6 +18,14 @@ type AddChildFormState = {
 };
 
 type AddChildErrors = Partial<Record<"fullName" | "birthDate" | "room", string>>;
+
+const initialFormState: AddChildFormState = {
+  fullName: "",
+  birthDate: "",
+  room: "Sun",
+  allergies: "",
+  medicalNotes: "",
+};
 
 const labelClassName =
   "mb-2 block text-[12px] font-extrabold tracking-[0.7px] text-[#94887B]";
@@ -32,6 +46,8 @@ function validateAddChildForm(formState: AddChildFormState): AddChildErrors {
     errors.birthDate = addChildData.requiredMessage;
   } else if (!dateFormatPattern.test(formState.birthDate)) {
     errors.birthDate = addChildData.dateFormatMessage;
+  } else if (!isValidDateFormat(formState.birthDate)) {
+    errors.birthDate = addChildData.invalidDateMessage;
   }
 
   if (!formState.room) {
@@ -55,15 +71,13 @@ function FieldError({ id, message }: { id: string; message?: string }) {
   );
 }
 
-export default function AddChildModal() {
+export default function AddChildModal({
+  onAddChild,
+}: {
+  onAddChild: (child: Child) => void;
+}) {
   const [isOpen, setIsOpen] = useState(false);
-  const [formState, setFormState] = useState<AddChildFormState>({
-    fullName: "",
-    birthDate: "",
-    room: "Sun",
-    allergies: "",
-    medicalNotes: "",
-  });
+  const [formState, setFormState] = useState<AddChildFormState>(initialFormState);
   const [errors, setErrors] = useState<AddChildErrors>({});
   const fullNameRef = useRef<HTMLInputElement>(null);
 
@@ -87,6 +101,8 @@ export default function AddChildModal() {
     setErrors(nextErrors);
 
     if (Object.keys(nextErrors).length === 0) {
+      onAddChild(createChild(formState));
+      setFormState(initialFormState);
       setIsOpen(false);
     }
   };

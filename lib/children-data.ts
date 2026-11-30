@@ -25,6 +25,50 @@ export type Child = {
   parents?: Parent[];
 };
 
+export type NewChildInput = {
+  fullName: string;
+  birthDate: string;
+  room: string;
+  allergies: string;
+  medicalNotes: string;
+};
+
+function getAge(birthDate: string): number {
+  const [day, month, year] = birthDate.split("/").map(Number);
+  const today = new Date();
+  const currentMonth = today.getMonth() + 1;
+  let age = today.getFullYear() - year;
+
+  if (currentMonth < month || (currentMonth === month && today.getDate() < day)) {
+    age -= 1;
+  }
+
+  return Math.max(age, 0);
+}
+
+export function createChild(input: NewChildInput): Child {
+  const name = input.fullName.trim();
+  const slug = name
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+  const allergyBadge = input.allergies.split(",")[0].trim().toUpperCase();
+
+  return {
+    id: `${slug}-${Date.now()}`,
+    name,
+    initial: name.charAt(0).toUpperCase(),
+    age: getAge(input.birthDate),
+    avatarBg: "#C9B6E8",
+    avatarFg: "#7B5FC0",
+    allergyBadge: allergyBadge || undefined,
+    linkedParentsLabel: "no parents linked",
+    allergyNote: input.medicalNotes.trim() || undefined,
+    birthDate: input.birthDate,
+    room: input.room,
+  };
+}
+
 export const children: Child[] = [
   {
     id: "mateo",
