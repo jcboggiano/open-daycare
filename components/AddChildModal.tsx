@@ -11,11 +11,49 @@ type AddChildFormState = {
   medicalNotes: string;
 };
 
+type AddChildErrors = Partial<Record<"fullName" | "birthDate" | "room", string>>;
+
 const labelClassName =
   "mb-2 block text-[12px] font-extrabold tracking-[0.7px] text-[#94887B]";
 
 const fieldClassName =
   "w-full px-4 py-[13px] text-[15px] text-[#3F362E] bg-white border-[1.5px] border-[#EADFD0] rounded-[14px] outline-none placeholder:text-[#B6A99B]";
+
+const dateFormatPattern = /^\d{2}\/\d{2}\/\d{4}$/;
+
+function validateAddChildForm(formState: AddChildFormState): AddChildErrors {
+  const errors: AddChildErrors = {};
+
+  if (!formState.fullName.trim()) {
+    errors.fullName = addChildData.requiredMessage;
+  }
+
+  if (!formState.birthDate.trim()) {
+    errors.birthDate = addChildData.requiredMessage;
+  } else if (!dateFormatPattern.test(formState.birthDate)) {
+    errors.birthDate = addChildData.dateFormatMessage;
+  }
+
+  if (!formState.room) {
+    errors.room = addChildData.requiredMessage;
+  }
+
+  return errors;
+}
+
+function FieldError({ id, message }: { id: string; message?: string }) {
+  if (!message) return null;
+
+  return (
+    <p
+      id={id}
+      role="alert"
+      className="mt-1 text-[12px] font-bold text-[#D9583C]"
+    >
+      {message}
+    </p>
+  );
+}
 
 export default function AddChildModal() {
   const [isOpen, setIsOpen] = useState(false);
@@ -26,6 +64,7 @@ export default function AddChildModal() {
     allergies: "",
     medicalNotes: "",
   });
+  const [errors, setErrors] = useState<AddChildErrors>({});
   const fullNameRef = useRef<HTMLInputElement>(null);
 
   useEffect(() => {
@@ -43,11 +82,23 @@ export default function AddChildModal() {
     return () => window.removeEventListener("keydown", handleKeyDown);
   }, [isOpen]);
 
+  const handleSave = () => {
+    const nextErrors = validateAddChildForm(formState);
+    setErrors(nextErrors);
+
+    if (Object.keys(nextErrors).length === 0) {
+      setIsOpen(false);
+    }
+  };
+
   return (
     <>
       <button
         type="button"
-        onClick={() => setIsOpen(true)}
+        onClick={() => {
+          setErrors({});
+          setIsOpen(true);
+        }}
         className="flex items-center gap-2 px-[18px] py-[11px] rounded-[14px] bg-[linear-gradient(180deg,#F4977E,#EE8164)] text-white font-extrabold text-[14.5px] shadow-[0_8px_18px_-8px_rgba(238,129,100,0.7)]"
       >
         <svg
@@ -94,6 +145,7 @@ export default function AddChildModal() {
               </span>
               <button
                 type="button"
+                onClick={handleSave}
                 className="text-[#D9583C] font-extrabold text-[15px]"
               >
                 {addChildData.saveLabel}
@@ -117,7 +169,15 @@ export default function AddChildModal() {
                     }))
                   }
                   placeholder={addChildData.fullNamePlaceholder}
+                  aria-invalid={Boolean(errors.fullName)}
+                  aria-describedby={
+                    errors.fullName ? "add-child-full-name-error" : undefined
+                  }
                   className={fieldClassName}
+                />
+                <FieldError
+                  id="add-child-full-name-error"
+                  message={errors.fullName}
                 />
               </div>
 
@@ -140,7 +200,15 @@ export default function AddChildModal() {
                       }))
                     }
                     placeholder={addChildData.birthDatePlaceholder}
+                    aria-invalid={Boolean(errors.birthDate)}
+                    aria-describedby={
+                      errors.birthDate ? "add-child-birth-date-error" : undefined
+                    }
                     className={fieldClassName}
+                  />
+                  <FieldError
+                    id="add-child-birth-date-error"
+                    message={errors.birthDate}
                   />
                 </div>
 
@@ -156,6 +224,10 @@ export default function AddChildModal() {
                         ...current,
                         room: event.target.value as Room,
                       }))
+                    }
+                    aria-invalid={Boolean(errors.room)}
+                    aria-describedby={
+                      errors.room ? "add-child-room-error" : undefined
                     }
                     className={`${fieldClassName} appearance-none pr-10 font-bold cursor-pointer`}
                   >
@@ -178,6 +250,10 @@ export default function AddChildModal() {
                   >
                     <path d="m6 9 6 6 6-6" />
                   </svg>
+                  <FieldError
+                    id="add-child-room-error"
+                    message={errors.room}
+                  />
                 </div>
               </div>
 
