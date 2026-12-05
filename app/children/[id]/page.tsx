@@ -63,7 +63,7 @@ async function ChildProfile({
               ) : null}
               <ChildDetails child={child} />
             </div>
-            <LinkedParents parents={child.parents ?? []} />
+            <LinkedParents parents={child.parents ?? []} childName={child.name} />
           </div>
         </div>
       </main>
