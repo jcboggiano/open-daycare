@@ -1,0 +1,91 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - complementary [ref=f2e3]:
+      - link "OpenDayCare Sun Room" [ref=f2e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f2e9]:
+          - generic [ref=f2e10]: OpenDayCare
+          - generic [ref=f2e11]: Sun Room
+      - link "New post" [ref=f2e12] [cursor=pointer]:
+        - /url: "#"
+      - navigation [ref=f2e15]:
+        - link "Feed" [ref=f2e16] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=f2e19] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=f2e24] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=f2e27] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f2e32]:
+        - generic [ref=f2e33]: C
+        - generic [ref=f2e34]:
+          - generic [ref=f2e35]: Caro Giménez
+          - generic [ref=f2e36]: Teacher · Sun Room
+        - link "Log out" [ref=f2e37] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=f2e40]:
+      - generic [ref=f2e41]:
+        - generic [ref=f2e42]:
+          - generic [ref=f2e43]: DAYCARE · SUN ROOM
+          - heading "Hi, Caro" [level=1] [ref=f2e44]
+          - paragraph [ref=f2e45]: 12 children · Tuesday, Jun 17
+        - link "C Share a moment…" [ref=f2e46] [cursor=pointer]:
+          - /url: "#"
+          - generic [ref=f2e47]: C
+          - generic [ref=f2e48]: Share a moment…
+        - generic [ref=f2e53]: POSTED TODAY
+        - generic [ref=f2e56]:
+          - article [ref=f2e57]:
+            - generic [ref=f2e58]:
+              - generic [ref=f2e59]: M
+              - generic [ref=f2e60]:
+                - generic [ref=f2e61]: Mateo
+                - generic [ref=f2e62]: 14:20 · posted by you
+              - generic [ref=f2e63]: ACHIEVEMENT
+            - generic [ref=f2e66]: "To: Mateo's family"
+            - paragraph [ref=f2e67]: He used the potty all by himself for the first time! He was so happy to tell everyone. A big step.
+            - generic [ref=f2e68]:
+              - generic [ref=f2e69]: "3"
+              - link "1" [ref=f2e72] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f2e75] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=f2e76]:
+            - generic [ref=f2e77]:
+              - generic [ref=f2e78]: M
+              - generic [ref=f2e79]:
+                - generic [ref=f2e80]: Mateo
+                - generic [ref=f2e81]: 09:40 · posted by you
+              - generic [ref=f2e82]: ACTIVITY
+            - generic [ref=f2e85]: "To: Mateo's family"
+            - paragraph [ref=f2e86]: We painted with tempera this morning. Mateo chose blue for everything and focused hard on mixing colors.
+            - link "Photo · painting with tempera" [ref=f2e87] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f2e93]:
+              - generic [ref=f2e94]: "5"
+              - link "2" [ref=f2e97] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f2e100] [cursor=pointer]:
+                - /url: "#"
+          - article [ref=f2e101]:
+            - generic [ref=f2e102]:
+              - generic [ref=f2e106]:
+                - generic [ref=f2e107]: General announcement
+                - generic [ref=f2e108]: 07:50 · posted by you
+              - generic [ref=f2e109]: ANNOUNCEMENT
+            - generic [ref=f2e112]: "To: the whole room"
+            - paragraph [ref=f2e113]: On Friday morning we're going to the park. Remember to send a cap and a small bottle of water.
+            - generic [ref=f2e114]:
+              - generic [ref=f2e115]: "8"
+              - link "0" [ref=f2e118] [cursor=pointer]:
+                - /url: "#"
+              - link "Edit" [ref=f2e121] [cursor=pointer]:
+                - /url: "#"
+  - button "Open Next.js Dev Tools" [ref=f2e127] [cursor=pointer]:
+    - generic [ref=f2e130]:
+      - text: Compiling
+      - generic [ref=f2e131]:
+        - generic [ref=f2e132]: .
+        - generic [ref=f2e133]: .
+        - generic [ref=f2e134]: .
