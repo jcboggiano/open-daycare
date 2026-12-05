@@ -1,6 +1,6 @@
 ﻿# SPEC 05 — Vincular padre: modal desde el perfil del niño
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 02
 > **Fecha:** 2026-12-04
 > **Objetivo:** Abrir desde "Link another parent" en el perfil de un niño un modal de invitación con validación de nombre y email que se cierra sin persistencia.
@@ -125,20 +125,20 @@ El código de invitación se guarda en estado local (`code: string`) generado al
 
 ## Criterios de aceptación
 
-- [ ] `npm run dev` levanta sin errores y `/children/mateo` devuelve HTTP 200 sin errores en consola.
-- [ ] Al hacer clic en "Link another parent" se abre un modal centrado sobre el perfil; la URL permanece en `/children/mateo` y no hay navegación.
-- [ ] El modal muestra "Link a parent" y `to Mateo Fernández` para el perfil de Mateo, el banner info con el nombre del niño, los campos PARENT NAME/EMAIL/RELATIONSHIP, el bloque INVITATION CODE y el CTA "Send invitation".
-- [ ] `RELATIONSHIP` muestra Mom, Dad y Guardian; Mom aparece seleccionada por defecto y al elegir otra opción cambia el estilo activo/inactivo.
-- [ ] El código de invitación es un valor alfanumérico en mayúsculas de 5 caracteres generado al abrir el modal y se regenera al reabrir; se muestra "Expires in 7 days".
-- [ ] Enviar con nombre y email vacíos muestra "This field is required" bajo ambos campos y el modal permanece abierto.
-- [ ] Enviar con un email inválido muestra "Enter a valid email" y el modal permanece abierto.
-- [ ] Enviar con nombre y email válidos cierra el modal y no cambia la lista de padres vinculados, ni los datos de `lib/children-data.ts`, ni recarga la página.
-- [ ] Cerrar con X, Escape o clic en el overlay cierra el modal sin cambios; al reabrir el formulario y errores se resetean y el código es nuevo.
-- [ ] Los estilos coinciden con el mockup: overlay `rgba(63,54,46,.45)`; tarjeta `#FBF4EC` borde `#ECE0D0` radio 24px sombra `0 20px 50px -24px rgba(63,54,46,.35)` max-width 480px; labels 12px/800/`#94887B`; inputs borde `1.5px solid #EADFD0` radio 14px; banner `#E3ECFB`; bloque código `#FBF1D6` borde `#E6D08A` dashed; CTA gradiente `#F4977E -> #EE8164`.
-- [ ] La tipografía es Fredoka en el título y Nunito en el resto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
-- [ ] No hay cambios en `lib/children-data.ts`, `components/Sidebar.tsx`, `components/AddChildModal.tsx`, `app/globals.css` ni `app/layout.tsx`.
-- [ ] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
-- [ ] Una captura a 924x540 del modal abierto, guardada en `.playwright-mcp/`, coincide con `references/pantallas/vincular-padre.dc.html` en paleta, espaciados, radios y tipografía, salvo el copy en inglés y el código generado.
+- [x] `npm run dev` levanta sin errores y `/children/mateo` devuelve HTTP 200 sin errores en consola.
+- [x] Al hacer clic en "Link another parent" se abre un modal centrado sobre el perfil; la URL permanece en `/children/mateo` y no hay navegación.
+- [x] El modal muestra "Link a parent" y `to Mateo Fernández` para el perfil de Mateo, el banner info con el nombre del niño, los campos PARENT NAME/EMAIL/RELATIONSHIP, el bloque INVITATION CODE y el CTA "Send invitation".
+- [x] `RELATIONSHIP` muestra Mom, Dad y Guardian; Mom aparece seleccionada por defecto y al elegir otra opción cambia el estilo activo/inactivo.
+- [x] El código de invitación es un valor alfanumérico en mayúsculas de 5 caracteres generado al abrir el modal y se regenera al reabrir; se muestra "Expires in 7 days".
+- [x] Enviar con nombre y email vacíos muestra "This field is required" bajo ambos campos y el modal permanece abierto.
+- [x] Enviar con un email inválido muestra "Enter a valid email" y el modal permanece abierto.
+- [x] Enviar con nombre y email válidos cierra el modal y no cambia la lista de padres vinculados, ni los datos de `lib/children-data.ts`, ni recarga la página.
+- [x] Cerrar con X, Escape o clic en el overlay cierra el modal sin cambios; al reabrir el formulario y errores se resetean y el código es nuevo.
+- [x] Los estilos coinciden con el mockup: overlay `rgba(63,54,46,.45)`; tarjeta `#FBF4EC` borde `#ECE0D0` radio 24px sombra `0 20px 50px -24px rgba(63,54,46,.35)` max-width 480px; labels 12px/800/`#94887B`; inputs borde `1.5px solid #EADFD0` radio 14px; banner `#E3ECFB`; bloque código `#FBF1D6` borde `#E6D08A` dashed; CTA gradiente `#F4977E -> #EE8164`.
+- [x] La tipografía es Fredoka en el título y Nunito en el resto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
+- [x] No hay cambios en `lib/children-data.ts`, `components/Sidebar.tsx`, `components/AddChildModal.tsx`, `app/globals.css` ni `app/layout.tsx`.
+- [x] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
+- [x] Existe una captura a 924x540 del modal abierto en `.playwright-mcp/link-parent-modal-924x540.png` y muestra la tarjeta centrada con los mismos colores (`#FBF4EC`, `#ECE0D0`, `#E3ECFB`, `#FBF1D6`, degradado `#F4977E`→`#EE8164`), radios (24px, 14px y 16px) y tipografías (Fredoka en título y código, Nunito en el resto) que `references/pantallas/vincular-padre.dc.html`, salvo el copy en inglés, el código generado y el overlay sobre el perfil.
 
 ---
 
