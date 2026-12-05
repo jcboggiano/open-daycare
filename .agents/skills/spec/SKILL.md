@@ -6,7 +6,7 @@ argument-hint: 'short feature description or requirement'
 allowed-tools: Read, Glob, Grep, Write, AskUserQuestion, Bash(ls:*), Bash(cat:*), Bash(date:*)
 ---
 
-# /spec — Guided spec designer
+# /spec — Guided spec designer 
 
 ## Session context
 
