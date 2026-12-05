@@ -49,6 +49,19 @@ Use `npm` (lockfile: `package-lock.json`).
 
 - Playwright: write screenshots and any Playwright output to `.playwright-mcp/`.
 - Context7: use it for up-to-date framework/library docs instead of guessing.
+- Supabase: remote MCP (`mcp.supabase.com`, project_ref `frtsngruwgrgplfgozkm`), features docs/account/database/debugging/development/functions/branching/feedback/notebooks. Use it to inspect the schema, run SQL, read logs and manage migrations on the project.
+
+## Supabase (base de datos)
+
+- The database is hosted on Supabase (project_ref `frtsngruwgrgplfgozkm`). `SUPABASE_DB_PASSWORD` lives in `.env`; never commit it or expose it to the client.
+- The reference schema (tables, columns, relations) is in `../07-DB-Schema` via the `docs` reference in `opencode.json`. It is design-only and **not yet applied** to the database.
+- Before writing queries or migrations, verify the real schema with the Supabase MCP (`list_tables`, `execute_sql`); do not assume the reference schema matches production.
+- Supabase changes frequently: check `https://supabase.com/changelog.md` and the current docs before implementing. Every table in an exposed schema (e.g. `public`) needs RLS enabled plus policies that match the real access model.
+
+## Skills
+
+- `.agents/skills/supabase` — load for ANY Supabase task (Database, Auth, Edge Functions, Realtime, Storage, RLS, migrations, logs, debugging).
+- `.agents/skills/supabase-postgres-best-practices` — load BEFORE writing or changing anything in Postgres (tables, columns, indexes, RLS, migrations, SQL). It is a security/performance guide, not just performance.
 
 
 ## Spec Driven Development - Skills
