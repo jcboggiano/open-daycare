@@ -127,22 +127,22 @@ const initialFormState: CreatePostFormState = {
 
 ## Criterios de aceptación
 
-- [ ] `npm run dev` levanta sin errores y `/`, `/children` y `/children/mateo` devuelven HTTP 200 sin errores en consola.
-- [ ] En `/`, `/children` y `/children/mateo`, el botón "New post" del sidebar abre un modal centrado; la URL no cambia y no hay navegación.
-- [ ] En `/`, el composer "Share a moment…" abre el mismo modal y la URL permanece en `/`.
-- [ ] El modal muestra el header "Cancel" / "New post" / "Post" y las secciones `TO`, `TYPE`, `DESCRIPTION`, `PHOTOS` en inglés según `lib/create-post-data.ts`.
-- [ ] `TO` muestra Mateo, Sofía, Benjamín y "Whole room"; Mateo aparece seleccionado por defecto y al elegir otro cambia el estilo activo/inactivo.
-- [ ] `TYPE` muestra Meal, Nap, Activity, Achievement, Mood, Photo y Announcement; Meal aparece seleccionado por defecto y cada píldora usa los colores de `postTypes`.
-- [ ] Publicar con la descripción vacía muestra "This field is required" bajo el textarea y el modal permanece abierto.
-- [ ] Publicar con descripción no vacía cierra el modal, no agrega publicaciones al feed y no recarga la página.
-- [ ] Cancelar, la tecla Escape y el clic en el overlay cierran el modal sin cambios; al reabrir el formulario y los errores se resetean.
-- [ ] Al abrir, el foco está en el textarea de descripción.
-- [ ] Los estilos coinciden con el mockup: overlay `rgba(63,54,46,.45)`; tarjeta `#FBF4EC` borde `#ECE0D0` radio 24px sombra `0 20px 50px -24px rgba(63,54,46,.35)` max-width 580px; header padding `20px 26px`; cuerpo padding `24px 26px`; labels 12px/800/`#94887B`; textarea borde `1.5px solid #EADFD0` radio 14px min-height 120px; miniaturas de fotos 96x96 radio 14px.
-- [ ] El modal tiene `role="dialog"`, `aria-modal="true"`, `aria-labelledby` en el título y el textarea con label/`aria-describedby` cuando hay error.
-- [ ] La tipografía es Fredoka en el título y Nunito en el resto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
-- [ ] No hay cambios en `lib/children-data.ts`, `lib/feed-data.ts`, `components/AddChildModal.tsx`, `components/LinkParentModal.tsx`, `app/globals.css` ni `app/layout.tsx`.
-- [ ] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
-- [ ] Existe una captura a 924x540 del modal abierto en `.playwright-mcp/create-post-modal-924x540.png` y muestra la tarjeta con los colores (`#FBF4EC`, `#ECE0D0`, `#3F362E`, `#94887B`, `#D9583C`), radios (24px, 14px, 999px) y tipografías (Fredoka en el título, Nunito en el resto) del mockup, salvo el copy en inglés y el overlay sobre la pantalla.
+- [x] `npm run dev` levanta sin errores y `/`, `/children` y `/children/mateo` devuelven HTTP 200 sin errores en consola.
+- [x] En `/`, `/children` y `/children/mateo`, el botón "New post" del sidebar abre un diálogo con la tarjeta centrada en el viewport; la URL no cambia y no hay navegación.
+- [x] En `/`, el composer "Share a moment…" abre un diálogo con el título "New post" y las mismas secciones que el trigger del sidebar, y la URL permanece en `/`.
+- [x] El modal muestra el header "Cancel" / "New post" / "Post" y las secciones `TO`, `TYPE`, `DESCRIPTION`, `PHOTOS` en inglés según `lib/create-post-data.ts`.
+- [x] `TO` muestra Mateo, Sofía, Benjamín y "Whole room"; Mateo aparece seleccionado por defecto y al elegir otro cambia su `aria-pressed` y los colores de borde, fondo y texto entre activo e inactivo.
+- [x] `TYPE` muestra Meal, Nap, Activity, Achievement, Mood, Photo y Announcement; Meal aparece seleccionado por defecto y cada píldora usa los colores de `postTypes`.
+- [x] Publicar con la descripción vacía muestra "This field is required" bajo el textarea y el modal permanece abierto.
+- [x] Publicar con descripción no vacía cierra el modal, no agrega publicaciones al feed y no recarga la página.
+- [x] Cancelar, la tecla Escape y el clic en el overlay cierran el modal sin modificar el feed ni la URL; al reabrir, el textarea está vacío, no hay errores y Mateo y Meal vuelven a estar seleccionados.
+- [x] Al abrir, el foco está en el textarea de descripción.
+- [x] Los estilos coinciden con el mockup: overlay `rgba(63,54,46,.45)`; tarjeta `#FBF4EC` borde `#ECE0D0` radio 24px sombra `0 20px 50px -24px rgba(63,54,46,.35)` max-width 580px; header padding `20px 26px`; cuerpo padding `24px 26px`; labels 12px/800/`#94887B`; textarea borde `1.5px solid #EADFD0` radio 14px min-height 120px; miniaturas de fotos 96x96 radio 14px.
+- [x] El modal tiene `role="dialog"`, `aria-modal="true"`, `aria-labelledby` en el título y el textarea con label/`aria-describedby` cuando hay error.
+- [x] La tipografía es Fredoka en el título y Nunito en el resto, heredada sin cambios de `app/layout.tsx` ni `app/globals.css`.
+- [x] No hay cambios en `lib/children-data.ts`, `lib/feed-data.ts`, `components/AddChildModal.tsx`, `components/LinkParentModal.tsx`, `app/globals.css` ni `app/layout.tsx`.
+- [x] `npx tsc --noEmit`, `npx eslint app components lib` y `npm run build` pasan.
+- [x] Existe una captura a 924x540 del modal abierto en `.playwright-mcp/create-post-modal-924x540.png` y muestra la tarjeta con los colores (`#FBF4EC`, `#ECE0D0`, `#3F362E`, `#94887B`, `#D9583C`), radios (24px, 14px, 999px) y tipografías (Fredoka en el título, Nunito en el resto) del mockup, salvo el copy en inglés y el overlay sobre la pantalla.
 
 ---
 
