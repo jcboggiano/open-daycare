@@ -1,4 +1,5 @@
 import type { Parent } from "@/lib/children-data";
+import LinkParentModal from "@/components/LinkParentModal";
 
 const statusStyles = {
   active: {
@@ -15,7 +16,13 @@ const statusStyles = {
   },
 };
 
-export default function LinkedParents({ parents }: { parents: Parent[] }) {
+export default function LinkedParents({
+  parents,
+  childName,
+}: {
+  parents: Parent[];
+  childName: string;
+}) {
   return (
     <div className="w-[300px] shrink-0 flex flex-col gap-[14px]">
       <a
@@ -70,25 +77,7 @@ export default function LinkedParents({ parents }: { parents: Parent[] }) {
               </div>
             );
           })}
-          <a href="#" className="flex items-center gap-3 pt-2">
-            <span className="w-10 h-10 rounded-full border-[1.5px] border-dashed border-[#D8CBBA] flex items-center justify-center text-[#B0A290] shrink-0">
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2.2"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              >
-                <path d="M12 5v14M5 12h14" />
-              </svg>
-            </span>
-            <span className="font-extrabold text-[14.5px] text-[#C5503A]">
-              Link another parent
-            </span>
-          </a>
+          <LinkParentModal childName={childName} />
         </div>
       </div>
     </div>

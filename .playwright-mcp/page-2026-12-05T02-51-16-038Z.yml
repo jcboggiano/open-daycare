@@ -1,0 +1,102 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - complementary [ref=e3]:
+      - link "OpenDayCare Sun Room" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e9]:
+          - generic [ref=e10]: OpenDayCare
+          - generic [ref=e11]: Sun Room
+      - link "New post" [ref=e12] [cursor=pointer]:
+        - /url: "#"
+      - navigation [ref=e15]:
+        - link "Feed" [ref=e16] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=e19] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=e24] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=e27] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e32]:
+        - generic [ref=e33]: C
+        - generic [ref=e34]:
+          - generic [ref=e35]: Caro Giménez
+          - generic [ref=e36]: Teacher · Sun Room
+        - link "Log out" [ref=e37] [cursor=pointer]:
+          - /url: "#"
+    - main [ref=e40]:
+      - generic [ref=e41]:
+        - link "Back to Children" [ref=e42] [cursor=pointer]:
+          - /url: /children
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - generic [ref=e48]: M
+              - generic [ref=e49]:
+                - heading "Mateo Fernández" [level=1] [ref=e50]
+                - paragraph [ref=e51]: 3 years · Sun Room
+              - link "Edit" [ref=e52] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=e58]:
+              - generic [ref=e59]: Allergies & notes
+              - generic [ref=e60]: Peanut allergy. Avoid nuts. Keeps an inhaler in his backpack.
+            - generic [ref=e61]:
+              - generic [ref=e62]:
+                - generic [ref=e63]: Date of birth
+                - generic [ref=e64]: Mar 12, 2022
+              - generic [ref=e65]:
+                - generic [ref=e66]: Room
+                - generic [ref=e67]: Sun
+              - generic [ref=e68]:
+                - generic [ref=e69]: Admission
+                - generic [ref=e70]: Feb 2025
+          - generic [ref=e71]:
+            - link "Day summary" [ref=e72] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=e76]:
+              - generic [ref=e77]: LINKED PARENTS
+              - generic [ref=e78]:
+                - generic [ref=e79]:
+                  - generic [ref=e80]: L
+                  - generic [ref=e81]:
+                    - generic [ref=e82]: Lucía Fernández
+                    - generic [ref=e83]: Mom · active
+                  - generic [ref=e84]: ACTIVE
+                - generic [ref=e85]:
+                  - generic [ref=e86]: D
+                  - generic [ref=e87]:
+                    - generic [ref=e88]: Diego Fernández
+                    - generic [ref=e89]: Dad · invitation sent
+                  - generic [ref=e90]: PENDING
+                - button "Link another parent" [ref=e91]
+                - dialog "Link a parent" [ref=e98]:
+                  - generic [ref=e99]:
+                    - generic [ref=e100]:
+                      - generic [ref=e101]: Link a parent
+                      - generic [ref=e102]: to Mateo Fernández
+                    - button "Close" [ref=e103]
+                  - generic [ref=e106]:
+                    - generic [ref=e107]: We'll send an email with a code so they can activate their account. They will only see Mateo Fernández's feed.
+                    - generic [ref=e112]:
+                      - generic [ref=e113]: PARENT NAME
+                      - textbox "PARENT NAME" [invalid] [ref=e114]:
+                        - /placeholder: E.g. Diego Fernández
+                      - alert [ref=e141]: This field is required
+                    - generic [ref=e115]:
+                      - generic [ref=e116]: EMAIL
+                      - textbox "EMAIL" [invalid] [ref=e117]:
+                        - /placeholder: email@example.com
+                      - alert [ref=e142]: This field is required
+                    - generic [ref=e118]:
+                      - generic [ref=e119]: RELATIONSHIP
+                      - generic [ref=e120]:
+                        - button "Mom" [ref=e121] [cursor=pointer]
+                        - button "Dad" [ref=e122] [cursor=pointer]
+                        - button "Guardian" [ref=e123] [cursor=pointer]
+                    - generic [ref=e124]:
+                      - generic [ref=e125]: INVITATION CODE
+                      - generic [ref=e126]: Y7D38
+                      - generic [ref=e127]: Expires in 7 days
+                    - button "Send invitation" [active] [ref=e128]
+  - button "Open Next.js Dev Tools" [ref=e137] [cursor=pointer]
+  - alert [ref=e96]
