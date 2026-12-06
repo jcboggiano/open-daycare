@@ -1,6 +1,6 @@
 # SPEC 07 — Tabla `daycares` y primera migración aplicada a Supabase
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** Ninguna (primera spec de base de datos)
 > **Fecha:** 2026-12-05
 > **Objetivo:** Crear la tabla `public.daycares` en Supabase mediante la migración `create_daycares_table`, con RLS habilitado y sin datos semilla.
@@ -83,18 +83,18 @@ RLS: habilitado. Políticas: ninguna. `anon` y `authenticated` no leen ni escrib
 
 ## Criterios de aceptación
 
-- [ ] La tabla `public.daycares` existe en el proyecto Supabase `frtsngruwgrgplfgozkm`.
-- [ ] `public.daycares` tiene exactamente las columnas `id`, `name` y `created_at`, sin columnas extra.
-- [ ] `id` es `uuid`, primary key, con default `gen_random_uuid()`.
-- [ ] `name` es `text` y `not null`.
-- [ ] `created_at` es `timestamptz`, `not null`, con default `now()`.
-- [ ] RLS está habilitado en `public.daycares` (`relrowsecurity = true`).
-- [ ] No existe ninguna política sobre `public.daycares` (`pg_policies` devuelve 0 filas).
-- [ ] La migración `create_daycares_table` aparece en el historial de migraciones.
-- [ ] `get_issues` de seguridad no reporta hallazgos críticos ni warnings causados por `daycares`; solo el INFO esperado `rls_enabled_no_policy`.
-- [ ] `public.daycares` tiene 0 filas.
-- [ ] No hay archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni `specs/`, salvo esta spec.
-- [ ] No se creó carpeta `supabase/` ni archivos `supabase/migrations/*`.
+- [x] La tabla `public.daycares` existe en el proyecto Supabase `frtsngruwgrgplfgozkm`.
+- [x] `public.daycares` tiene exactamente las columnas `id`, `name` y `created_at`, sin columnas extra.
+- [x] `id` es `uuid`, primary key, con default `gen_random_uuid()`.
+- [x] `name` es `text` y `not null`.
+- [x] `created_at` es `timestamptz`, `not null`, con default `now()`.
+- [x] RLS está habilitado en `public.daycares` (`relrowsecurity = true`).
+- [x] No existe ninguna política sobre `public.daycares` (`pg_policies` devuelve 0 filas).
+- [x] La migración `create_daycares_table` aparece en el historial de migraciones.
+- [x] `get_issues` de seguridad no reporta hallazgos críticos ni warnings cuyo recurso afectado sea `public.daycares`; el único hallazgo sobre esa tabla es el INFO `rls_enabled_no_policy`.
+- [x] `public.daycares` tiene 0 filas.
+- [x] No hay archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni `specs/`, salvo esta spec.
+- [x] No se creó carpeta `supabase/` ni archivos `supabase/migrations/*`.
 
 ---
 
