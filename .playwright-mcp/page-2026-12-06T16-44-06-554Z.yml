@@ -1,0 +1,24 @@
+- generic [active] [ref=f7e1]:
+  - main [ref=f7e2]:
+    - generic [ref=f7e3]:
+      - heading "Welcome to OpenDayCare" [level=1] [ref=f7e10]
+      - paragraph [ref=f7e11]: You were invited to follow your child's day. Create your password to activate the account.
+      - generic [ref=f7e12]:
+        - generic [ref=f7e13]: M
+        - generic [ref=f7e14]:
+          - generic [ref=f7e15]: You were invited to follow
+          - generic [ref=f7e16]: Mateo · Sun Room
+      - generic [ref=f7e17]: INVITATION CODE
+      - textbox [ref=f7e18]: 7K4P9
+      - generic [ref=f7e19]: EMAIL
+      - textbox [ref=f7e20]: lucia.fernandez@gmail.com
+      - generic [ref=f7e21]: CREATE PASSWORD
+      - textbox "••••••••" [ref=f7e22]
+      - generic [ref=f7e23] [cursor=pointer]: I authorize the daycare to take and share photos of my child in the app.
+      - link "Activate my account" [ref=f7e28] [cursor=pointer]:
+        - /url: /
+      - paragraph [ref=f7e29]:
+        - text: Already have an account?
+        - link "Sign in" [ref=f7e30] [cursor=pointer]:
+          - /url: /sign-in
+  - alert [ref=f7e31]

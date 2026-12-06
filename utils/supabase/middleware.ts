@@ -29,7 +29,30 @@ export async function updateSession(request: NextRequest) {
     },
   );
 
-  await supabase.auth.getUser();
+  const {
+    data: { user },
+  } = await supabase.auth.getUser();
+
+  const pathname = request.nextUrl.pathname;
+  const isAuthRoute = pathname === "/sign-in" || pathname === "/activate";
+
+  const redirectWithCookies = (target: string) => {
+    const url = request.nextUrl.clone();
+    url.pathname = target;
+    const redirectResponse = NextResponse.redirect(url);
+    supabaseResponse.cookies.getAll().forEach((cookie) => {
+      redirectResponse.cookies.set(cookie);
+    });
+    return redirectResponse;
+  };
+
+  if (!user && !isAuthRoute) {
+    return redirectWithCookies("/sign-in");
+  }
+
+  if (user && isAuthRoute) {
+    return redirectWithCookies("/");
+  }
 
   return supabaseResponse;
 }

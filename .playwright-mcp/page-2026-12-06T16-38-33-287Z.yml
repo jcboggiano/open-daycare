@@ -1,0 +1,23 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e6]: OpenDayCare
+      - generic [ref=e13]:
+        - heading "Every child's day, shared with their family." [level=1] [ref=e14]
+        - paragraph [ref=e15]: Post moments, manage rooms and keep families close, all in one place.
+      - generic [ref=e16]: Sun Room Daycare
+    - generic [ref=e18]:
+      - heading "Sign in" [level=2] [ref=e19]
+      - paragraph [ref=e20]: Log in to see today.
+      - generic [ref=e21]:
+        - generic [ref=e22]: EMAIL
+        - textbox [ref=e23]
+        - generic [ref=e24]: PASSWORD
+        - textbox "••••••••" [ref=e25]
+        - generic [ref=e26]: Forgot your password?
+        - button "Sign in" [ref=e27]
+        - paragraph [ref=e28]:
+          - text: Invited by the daycare?
+          - link "Activate your account" [ref=e29] [cursor=pointer]:
+            - /url: /activate
+  - alert [ref=e30]

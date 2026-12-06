@@ -1,0 +1,83 @@
+
+> open-daycare@0.1.0 dev
+> next dev
+
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.34:3000
+- Environments: .env
+✓ Ready in 1264ms
+✓ Running next.config.ts took 108ms
+- Cache Components enabled
+- Partial Prefetching enabled
+- Experiments (use with caution):
+  ✓ agentFeedback
+
+ GET /sign-in 200 in 1774ms (next.js: 1531ms, proxy.ts: 4ms, application-code: 238ms)
+ GET /sign-in 200 in 132ms (next.js: 67ms, proxy.ts: 10ms, application-code: 55ms)
+ GET /sign-in 200 in 138ms (next.js: 8ms, proxy.ts: 10ms, application-code: 120ms)
+ GET /sign-in 200 in 92ms (next.js: 6ms, proxy.ts: 7ms, application-code: 79ms)
+ GET /sign-in 200 in 78ms (next.js: 7ms, proxy.ts: 9ms, application-code: 62ms)
+ GET /activate 200 in 273ms (next.js: 135ms, proxy.ts: 25ms, application-code: 113ms)
+ GET /sign-in 200 in 152ms (next.js: 48ms, proxy.ts: 24ms, application-code: 80ms)
+ POST /sign-in 200 in 115ms (next.js: 6ms, proxy.ts: 13ms, application-code: 97ms)
+  └─ ƒ signIn({"error":null}, {}) in 3ms app/sign-in/actions.ts
+ GET /sign-in 200 in 103ms (next.js: 13ms, proxy.ts: 11ms, application-code: 78ms)
+ POST /sign-in 200 in 1071ms (next.js: 8ms, proxy.ts: 8ms, application-code: 1055ms)
+  └─ ƒ signIn({"error":null}, {}) in 1027ms app/sign-in/actions.ts
+ GET /sign-in 200 in 167ms (next.js: 9ms, proxy.ts: 9ms, application-code: 149ms)
+ POST /sign-in 200 in 281ms (next.js: 7ms, proxy.ts: 10ms, application-code: 265ms)
+  └─ ƒ signIn({"error":null}, {}) in 249ms app/sign-in/actions.ts
+ GET /sign-in 200 in 120ms (next.js: 16ms, proxy.ts: 11ms, application-code: 93ms)
+ POST /sign-in 200 in 304ms (next.js: 8ms, proxy.ts: 8ms, application-code: 289ms)
+  └─ ƒ signIn({"error":null}, {}) in 277ms app/sign-in/actions.ts
+ GET /sign-in 200 in 140ms (next.js: 42ms, proxy.ts: 20ms, application-code: 78ms)
+ GET / 200 in 666ms (next.js: 73ms, proxy.ts: 513ms, application-code: 80ms)
+ POST /sign-in 200 in 2.4s (next.js: 9ms, proxy.ts: 17ms, application-code: 2.4s)
+  └─ ƒ signIn({"error":null}, {}) in 1709ms app/sign-in/actions.ts
+ GET / 200 in 368ms (next.js: 8ms, proxy.ts: 221ms, application-code: 139ms)
+ GET / 200 in 388ms (next.js: 5ms, proxy.ts: 272ms, application-code: 111ms)
+ GET /children 200 in 414ms (next.js: 74ms, proxy.ts: 233ms, application-code: 107ms)
+ GET /children/mateo 200 in 1567ms (next.js: 112ms, proxy.ts: 239ms, generate-params: 1065ms, application-code: 152ms)
+ GET / 200 in 492ms (next.js: 46ms, proxy.ts: 310ms, application-code: 135ms)
+ POST /auth/signout 303 in 2.4s (next.js: 1358ms, proxy.ts: 652ms, application-code: 395ms)
+ GET /sign-in 200 in 153ms (next.js: 27ms, proxy.ts: 6ms, application-code: 120ms)
+ GET /sign-in 200 in 138ms (next.js: 64ms, proxy.ts: 13ms, application-code: 61ms)
+ GET /sign-in 200 in 103ms (next.js: 8ms, proxy.ts: 8ms, application-code: 86ms)
+ GET /sign-in 200 in 89ms (next.js: 15ms, proxy.ts: 11ms, application-code: 64ms)
+ GET / 200 in 311ms (next.js: 37ms, proxy.ts: 190ms, application-code: 84ms)
+ POST /sign-in 200 in 1000ms (next.js: 6ms, proxy.ts: 16ms, application-code: 977ms)
+  └─ ƒ signIn({"error":null}, {}) in 644ms app/sign-in/actions.ts
+ GET /sign-in 200 in 361ms (next.js: 288ms, proxy.ts: 7ms, application-code: 66ms)
+ GET / 200 in 381ms (next.js: 38ms, proxy.ts: 217ms, application-code: 126ms)
+ GET / 200 in 335ms (next.js: 6ms, proxy.ts: 242ms, application-code: 87ms)
+ POST /auth/signout 303 in 498ms (next.js: 69ms, proxy.ts: 210ms, application-code: 220ms)
+ GET /sign-in 200 in 84ms (next.js: 25ms, proxy.ts: 4ms, application-code: 56ms)
+ GET /sign-in 200 in 81ms (next.js: 9ms, proxy.ts: 8ms, application-code: 63ms)
+ GET /sign-in 200 in 135ms (next.js: 8ms, proxy.ts: 16ms, application-code: 111ms)
+ GET /sign-in 200 in 120ms (next.js: 5ms, proxy.ts: 7ms, application-code: 109ms)
+ GET /sign-in 200 in 234ms (next.js: 119ms, proxy.ts: 11ms, application-code: 104ms)
+ POST /sign-in 200 in 25ms (next.js: 6ms, proxy.ts: 5ms, application-code: 14ms)
+  └─ ƒ signIn({"error":null}, {}) in 0ms app/sign-in/actions.ts
+ POST /sign-in 200 in 690ms (next.js: 64ms, proxy.ts: 11ms, application-code: 616ms)
+  └─ ƒ signIn({"error":"Email and password are required"}, {}) in 595ms app/sign-in/actions.ts
+ POST /sign-in 200 in 326ms (next.js: 7ms, proxy.ts: 9ms, application-code: 310ms)
+  └─ ƒ signIn({"error":"Invalid email or password"}, {}) in 295ms app/sign-in/actions.ts
+ GET / 200 in 357ms (next.js: 33ms, proxy.ts: 230ms, application-code: 94ms)
+ POST /sign-in 200 in 649ms (next.js: 5ms, proxy.ts: 11ms, application-code: 633ms)
+  └─ ƒ signIn({"error":"Invalid email or password"}, {}) in 257ms app/sign-in/actions.ts
+ GET / 200 in 379ms (next.js: 6ms, proxy.ts: 271ms, application-code: 103ms)
+ GET / 200 in 336ms (next.js: 5ms, proxy.ts: 220ms, application-code: 110ms)
+ GET /children 200 in 460ms (next.js: 62ms, proxy.ts: 257ms, application-code: 140ms)
+ GET /children/mateo 200 in 510ms (next.js: 48ms, proxy.ts: 261ms, generate-params: 25ms, application-code: 177ms)
+ GET / 200 in 772ms (next.js: 51ms, proxy.ts: 618ms, application-code: 103ms)
+ POST /auth/signout 303 in 626ms (next.js: 46ms, proxy.ts: 278ms, application-code: 302ms)
+ GET /sign-in 200 in 116ms (next.js: 23ms, proxy.ts: 8ms, application-code: 85ms)
+ GET /activate 200 in 161ms (next.js: 44ms, proxy.ts: 14ms, application-code: 103ms)
+ GET /sign-in 200 in 132ms (next.js: 56ms, proxy.ts: 13ms, application-code: 63ms)
+ GET / 200 in 309ms (next.js: 17ms, proxy.ts: 223ms, application-code: 69ms)
+ POST /sign-in 200 in 957ms (next.js: 7ms, proxy.ts: 6ms, application-code: 944ms)
+  └─ ƒ signIn({"error":null}, {}) in 618ms app/sign-in/actions.ts
+ POST /auth/signout 303 in 484ms (next.js: 18ms, proxy.ts: 231ms, application-code: 235ms)
+ GET /sign-in 200 in 96ms (next.js: 7ms, proxy.ts: 9ms, application-code: 81ms)
+ GET /sign-in 200 in 94ms (next.js: 8ms, proxy.ts: 8ms, application-code: 78ms)
