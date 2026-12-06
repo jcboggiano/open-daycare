@@ -81,3 +81,5 @@
  POST /auth/signout 303 in 484ms (next.js: 18ms, proxy.ts: 231ms, application-code: 235ms)
  GET /sign-in 200 in 96ms (next.js: 7ms, proxy.ts: 9ms, application-code: 81ms)
  GET /sign-in 200 in 94ms (next.js: 8ms, proxy.ts: 8ms, application-code: 78ms)
+✓ Compiled in 283ms
+✓ Compiled in 192ms
