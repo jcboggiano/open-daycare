@@ -1,6 +1,6 @@
 # SPEC 08 — Tabla `public.users` y enums `user_role` / `user_status`
 
-> **Estado:** Implemented
+> **Estado:** Implementes
 > **Depende de:** SPEC 07
 > **Fecha:** 2026-12-05
 > **Objetivo:** Crear la tabla `public.users`, los enums `user_role` y `user_status`, con FK `daycare_id` → `public.daycares`, RLS habilitado y sin políticas ni semilla.
@@ -106,20 +106,20 @@ RLS: habilitado. Políticas: ninguna.
 
 ## Criterios de aceptación
 
-- [ ] La tabla `public.users` existe en el proyecto Supabase `frtsngruwgrgplfgozkm`.
-- [ ] Los enums `public.user_role` y `public.user_status` existen con los valores del esquema.
-- [ ] `public.users` tiene exactamente las columnas `id`, `daycare_id`, `role`, `status`, `full_name`, `avatar_url`, `notify_on_post`, `daily_summary_enabled`, `created_at`, `updated_at`, sin columnas extra.
-- [ ] `id` es `uuid`, primary key, con default `gen_random_uuid()` y FK → `auth.users(id)` ON DELETE CASCADE.
-- [ ] `daycare_id` es `uuid`, `not null`, FK → `public.daycares(id)`.
-- [ ] `role` es `user_role` y `status` es `user_status`, ambos `not null`; `status` default `'active'`.
-- [ ] `notify_on_post` y `daily_summary_enabled` son `boolean` `not null` con default `true`.
-- [ ] `created_at` / `updated_at` son `timestamptz` `not null` con default `now()`.
-- [ ] RLS está habilitado en `public.users` (`relrowsecurity = true`).
-- [ ] No existe ninguna política sobre `public.users` (`pg_policies` devuelve 0 filas).
-- [ ] La migración `create_users_table` aparece en el historial de migraciones.
-- [ ] `get_issues` de seguridad no reporta hallazgos críticos ni warnings cuyo recurso afectado sea `public.users`; el único hallazgo sobre esa tabla es el INFO `rls_enabled_no_policy`.
-- [ ] `public.users` tiene 0 filas.
-- [ ] No hay archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni `specs/`, salvo esta spec.
+- [x] La tabla `public.users` existe en el esquema `public` del proyecto Supabase `frtsngruwgrgplfgozkm`.
+- [x] Los enums `public.user_role` y `public.user_status` existen con los valores definidos en el esquema (`staff,parent,admin` y `pending,active`).
+- [x] `public.users` tiene exactamente las columnas `id`, `daycare_id`, `role`, `status`, `full_name`, `avatar_url`, `notify_on_post`, `daily_summary_enabled`, `created_at`, `updated_at`, sin columnas extra.
+- [x] `id` es `uuid`, primary key, con default `gen_random_uuid()` y FK → `auth.users(id)` ON DELETE CASCADE.
+- [x] `daycare_id` es `uuid`, `not null`, FK → `public.daycares(id)`.
+- [x] `role` es `user_role` y `status` es `user_status`, ambos `not null`; `status` tiene default `'active'::user_status`.
+- [x] `notify_on_post` y `daily_summary_enabled` son `boolean` `not null` con default `true`.
+- [x] `created_at` y `updated_at` son `timestamptz` `not null` con default `now()`.
+- [x] RLS está habilitado en `public.users` (`pg_class.relrowsecurity = true`).
+- [x] No existe ninguna política RLS sobre `public.users` (`pg_policies` devuelve 0 filas).
+- [x] La migración `create_users_table` aparece en el historial de migraciones del proyecto.
+- [x] `get_issues(type=security)` no reporta hallazgos críticos ni warnings cuyo recurso afectado sea `public.users`; el único hallazgo de seguridad sobre esa tabla es el INFO `rls_enabled_no_policy`.
+- [x] `public.users` tiene 0 filas (`select count(*) = 0`).
+- [x] `git status --short` no muestra archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni otros archivos de `specs/`; el único archivo modificado es esta spec (`specs/database/08-usuarios-table.md`).
 
 ---
 
