@@ -57,6 +57,7 @@ Use `npm` (lockfile: `package-lock.json`).
 - The reference schema (tables, columns, relations) is in `../07-DB-Schema` via the `docs` reference in `opencode.json`. It is design-only and **not yet applied** to the database.
 - Before writing queries or migrations, verify the real schema with the Supabase MCP (`list_tables`, `execute_sql`); do not assume the reference schema matches production.
 - Supabase changes frequently: check `https://supabase.com/changelog.md` and the current docs before implementing. Every table in an exposed schema (e.g. `public`) needs RLS enabled plus policies that match the real access model.
+- **Siempre usa migraciones para manipular la base de datos:** cualquier cambio en el esquema (tablas, columnas, índices, RLS, políticas, funciones, etc.) se aplica mediante una migración vía Supabase MCP (`apply_migration`). Nunca ejecutes DDL directo (`CREATE TABLE`, `ALTER TABLE`, etc.) fuera de una migración, salvo para inspección (`SELECT`/`information_schema`). El historial de migraciones en Supabase es la fuente de verdad.
 
 ## Skills
 
