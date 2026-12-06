@@ -1,14 +1,8 @@
-import Link from "next/link";
 import AuthBrand from "@/components/AuthBrand";
-import AuthSubmitButton from "@/components/AuthSubmitButton";
+import SignInForm from "@/components/SignInForm";
 import { signInData } from "@/lib/auth-data";
 
 export default function SignInPage() {
-  const inputClass =
-    "w-full px-4 py-[14px] rounded-[14px] border-[1.5px] border-[#EADFD0] bg-white text-[15px] text-[#3F362E] placeholder:text-[#B6A99B] focus:outline-none";
-  const labelClass =
-    "text-[12px] font-bold tracking-[0.7px] text-[#94887B] mb-[8px]";
-
   return (
     <main className="min-h-screen grid grid-cols-[1.05fr_1fr] bg-[#FBF4EC]">
       <section className="relative overflow-hidden flex flex-col justify-between bg-[linear-gradient(155deg,#F6A98E_0%,#F2937A_45%,#EC7E62_100%)] p-[56px_60px] text-white">
@@ -41,38 +35,7 @@ export default function SignInPage() {
           <p className="m-0 mb-[28px] text-[#94887B] text-[15px]">
             {signInData.subtitle}
           </p>
-
-          <div className={labelClass}>{signInData.emailLabel}</div>
-          <input
-            type="email"
-            defaultValue={signInData.email}
-            className={`${inputClass} mb-[18px]`}
-          />
-
-          <div className={labelClass}>{signInData.passwordLabel}</div>
-          <input
-            type="password"
-            placeholder={signInData.passwordPlaceholder}
-            className={`${inputClass} mb-[10px]`}
-          />
-
-          <div className="text-right mb-[20px]">
-            <span className="text-[#C5503A] text-[13.5px] font-bold">
-              {signInData.forgotLabel}
-            </span>
-          </div>
-
-          <AuthSubmitButton href="/">{signInData.submit}</AuthSubmitButton>
-
-          <p className="text-center m-0 mt-[24px] text-[#94887B] text-[14.5px]">
-            {signInData.switchLabel}{" "}
-            <Link
-              href={signInData.switchHref}
-              className="text-[#C5503A] font-extrabold"
-            >
-              {signInData.switchText}
-            </Link>
-          </p>
+          <SignInForm />
         </div>
       </section>
     </main>
