@@ -44,6 +44,7 @@ Use `npm` (lockfile: `package-lock.json`).
 - Verify an implemented spec with `/verify-spec specs/NN-slug.md` (`.opencode/command/verify-spec.md`); it runs the `spec-verifier` agent at `.opencode/agent/spec-verifier.md`.
 - `spec-verifier` checks every acceptance criterion against the real code, commands and browser, rewrites non-boolean criteria, marks only verified `[x]`, and may edit **only** the `## Criterios de aceptación` section of `specs/*.md`. It never changes source code, config, mockups or screenshots.
 - Specs live in `specs/` (e.g. `01-feed-home.md`); config in `specs/.spec-config.yml`.
+- Any spec related to the database must be created in `specs/database/` (e.g. `specs/database/07-children-table.md`).
 
 ## MCPs
 
