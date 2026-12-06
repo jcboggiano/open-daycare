@@ -27,7 +27,7 @@
 
 ---
 
-## Modelo de datos
+## Modelo de datos 
 
 No introduce tablas, columnas ni migraciones. Usa Supabase Auth (`auth.users`) ya existente. `public.users` no se consulta (RLS habilitado y sin políticas de lectura). No se hardcodean contraseñas; el formulario no precarga password (el email puede quedar vacío por defecto, no el valor mock).
 
