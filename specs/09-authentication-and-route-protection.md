@@ -45,15 +45,15 @@ No introduce tablas, columnas ni migraciones. Usa Supabase Auth (`auth.users`) y
 
 ## Criterios de aceptación
 
-- [ ] `/sign-in` autentica con email/password reales contra Supabase y redirige a `/` en éxito.
-- [ ] Submit con campos vacíos muestra `Email and password are required`; credenciales inválidas muestran `Invalid email or password`; no se revela la existencia del email.
-- [ ] Usuario no autenticado que visita `/`, `/children` o `/children/[id]` es redirigido a `/sign-in`.
-- [ ] Usuario autenticado que visita `/sign-in` o `/activate` es redirigido a `/`.
-- [ ] `/activate` sigue siendo accesible sin sesión y conserva su UI/copy estático (SPEC 03).
-- [ ] El botón de logout en el sidebar cierra sesión y redirige a `/sign-in`; el nombre/rol del sidebar sigue hardcodeado.
-- [ ] “Forgot your password?” permanece inerte; no hay flujo de reset.
-- [ ] La protección usa `getUser()` en `proxy`/middleware (no `getSession()`); no se expone service role al cliente.
-- [ ] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
+- [x] `/sign-in` autentica con email/password reales contra Supabase y redirige a `/` en éxito.
+- [x] Submit con campos vacíos muestra `Email and password are required`; un email registrado con contraseña incorrecta y un email no registrado muestran el mismo mensaje `Invalid email or password`.
+- [x] Usuario no autenticado que visita `/`, `/children` o `/children/[id]` es redirigido a `/sign-in`.
+- [x] Usuario autenticado que visita `/sign-in` o `/activate` es redirigido a `/`.
+- [x] `/activate` sin sesión devuelve HTTP 200 y muestra el copy de `lib/auth-data.ts` (`Welcome to OpenDayCare`, `Mateo · Sun Room`, `7K4P9`, `lucia.fernandez@gmail.com`, `Activate my account`) con el fondo `#FBF4EC`, el CTA degradado `#F4977E`→`#EE8164` y el borde `#F2A78E` de CREATE PASSWORD definidos en SPEC 03.
+- [x] El botón de logout en el sidebar cierra sesión y redirige a `/sign-in`; el nombre/rol del sidebar sigue hardcodeado.
+- [x] “Forgot your password?” permanece inerte; no hay flujo de reset.
+- [x] La protección usa `getUser()` en `proxy`/middleware (no `getSession()`); no se expone service role al cliente.
+- [x] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
 
 ---
 
