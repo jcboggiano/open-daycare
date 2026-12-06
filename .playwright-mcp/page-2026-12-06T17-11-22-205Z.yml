@@ -1,0 +1,71 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e2]:
+    - complementary [ref=f10e3]:
+      - link "OpenDayCare Sun Room" [ref=f10e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f10e9]:
+          - generic [ref=f10e10]: OpenDayCare
+          - generic [ref=f10e11]: Sun Room
+      - button "New post" [ref=f10e12]
+      - navigation [ref=f10e15]:
+        - link "Feed" [ref=f10e16] [cursor=pointer]:
+          - /url: /
+        - link "Children" [ref=f10e19] [cursor=pointer]:
+          - /url: /children
+        - link "Notices" [ref=f10e24] [cursor=pointer]:
+          - /url: "#"
+        - link "My account" [ref=f10e27] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=f10e32]:
+        - generic [ref=f10e33]: C
+        - generic [ref=f10e34]:
+          - generic [ref=f10e35]: Caro Giménez
+          - generic [ref=f10e36]: Teacher · Sun Room
+        - button "Log out" [ref=f10e38]
+    - main [ref=f10e41]:
+      - generic [ref=f10e42]:
+        - link "Back to Children" [ref=f10e43] [cursor=pointer]:
+          - /url: /children
+        - generic [ref=f10e46]:
+          - generic [ref=f10e47]:
+            - generic [ref=f10e48]:
+              - generic [ref=f10e49]: M
+              - generic [ref=f10e50]:
+                - heading "Mateo Fernández" [level=1] [ref=f10e51]
+                - paragraph [ref=f10e52]: 3 years · Sun Room
+              - link "Edit" [ref=f10e53] [cursor=pointer]:
+                - /url: "#"
+            - generic [ref=f10e59]:
+              - generic [ref=f10e60]: Allergies & notes
+              - generic [ref=f10e61]: Peanut allergy. Avoid nuts. Keeps an inhaler in his backpack.
+            - generic [ref=f10e62]:
+              - generic [ref=f10e63]:
+                - generic [ref=f10e64]: Date of birth
+                - generic [ref=f10e65]: Mar 12, 2022
+              - generic [ref=f10e66]:
+                - generic [ref=f10e67]: Room
+                - generic [ref=f10e68]: Sun
+              - generic [ref=f10e69]:
+                - generic [ref=f10e70]: Admission
+                - generic [ref=f10e71]: Feb 2025
+          - generic [ref=f10e72]:
+            - link "Day summary" [ref=f10e73] [cursor=pointer]:
+              - /url: "#"
+            - generic [ref=f10e77]:
+              - generic [ref=f10e78]: LINKED PARENTS
+              - generic [ref=f10e79]:
+                - generic [ref=f10e80]:
+                  - generic [ref=f10e81]: L
+                  - generic [ref=f10e82]:
+                    - generic [ref=f10e83]: Lucía Fernández
+                    - generic [ref=f10e84]: Mom · active
+                  - generic [ref=f10e85]: ACTIVE
+                - generic [ref=f10e86]:
+                  - generic [ref=f10e87]: D
+                  - generic [ref=f10e88]:
+                    - generic [ref=f10e89]: Diego Fernández
+                    - generic [ref=f10e90]: Dad · invitation sent
+                  - generic [ref=f10e91]: PENDING
+                - button "Link another parent" [ref=f10e92]
+  - button "Open Next.js Dev Tools" [ref=f10e102] [cursor=pointer]
+  - alert [ref=f10e106]
