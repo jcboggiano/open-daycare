@@ -1,6 +1,6 @@
 # SPEC 08 — Tabla `public.users` y enums `user_role` / `user_status`
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 07
 > **Fecha:** 2026-12-05
 > **Objetivo:** Crear la tabla `public.users`, los enums `user_role` y `user_status`, con FK `daycare_id` → `public.daycares`, RLS habilitado y sin políticas ni semilla.
