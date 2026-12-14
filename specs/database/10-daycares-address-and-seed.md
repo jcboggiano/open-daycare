@@ -1,6 +1,6 @@
 # SPEC 10 — Columna `address` y seed de 4 guarderías en `public.daycares`
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 07
 > **Fecha:** 2026-12-13
 > **Objetivo:** Agregar la columna `address text not null` a `public.daycares` y sembrar exactamente 4 guarderías ficticias uruguayas mediante una única migración.
@@ -82,18 +82,18 @@ RLS: se mantiene habilitado sin políticas. La migración inserta con privilegio
 
 ## Criterios de aceptación
 
-- [ ] `public.daycares` tiene la columna `address` de tipo `text` con `is_nullable = 'NO'`.
-- [ ] La migración `add_daycares_address_and_seed` aparece en el historial de migraciones del proyecto.
-- [ ] `select count(*) from public.daycares` devuelve exactamente `4`.
-- [ ] Las 4 filas tienen `name` y `address` no nulos y no vacíos.
-- [ ] La fila `Guardería La Tortuga` existe con dirección `Av. 18 de Julio 1234, Montevideo`.
-- [ ] La fila `Jardín Arcoíris` existe con dirección `Bvar. Artigas 4567, Montevideo`.
-- [ ] La fila `Guardería Pimpollos` existe con dirección `Av. Brasil 2780, Montevideo`.
-- [ ] La fila `Jardín Los Cedros` existe con dirección `Av. Italia 3310, Montevideo`.
-- [ ] Los `id` de las 4 filas son UUIDs distintos generados por default (ninguno fue hardcodeado en la migración).
-- [ ] RLS sigue habilitado en `public.daycares` (`relrowsecurity = true`) y `pg_policies` sigue devolviendo 0 filas.
-- [ ] `get_issues(type=security)` no reporta hallazgos críticos ni warnings nuevos atribuibles a `public.daycares`.
-- [ ] `git status --short` no muestra archivos nuevos ni modificados en `app/`, `components/`, `lib/` ni `references/`; el único archivo nuevo es esta spec.
+- [x] `public.daycares` tiene la columna `address` de tipo `text` con `is_nullable = 'NO'`.
+- [x] La migración `add_daycares_address_and_seed` aparece en el historial de migraciones del proyecto.
+- [x] `select count(*) from public.daycares` devuelve exactamente `4`.
+- [x] Las 4 filas tienen `name` y `address` no nulos y no vacíos.
+- [x] La fila `Guardería La Tortuga` existe con dirección `Av. 18 de Julio 1234, Montevideo`.
+- [x] La fila `Jardín Arcoíris` existe con dirección `Bvar. Artigas 4567, Montevideo`.
+- [x] La fila `Guardería Pimpollos` existe con dirección `Av. Brasil 2780, Montevideo`.
+- [x] La fila `Jardín Los Cedros` existe con dirección `Av. Italia 3310, Montevideo`.
+- [x] Los `id` de las 4 filas son UUIDs distintos generados por default (ninguno fue hardcodeado en la migración).
+- [x] RLS sigue habilitado en `public.daycares` (`relrowsecurity = true`) y `pg_policies` sigue devolviendo 0 filas.
+- [x] `get_issues(type=security)` no reporta hallazgos de severidad `critical` ni hallazgos de severidad `warning` cuyo recurso afectado sea `public.daycares`.
+- [x] `git status --short` no muestra archivos nuevos ni modificados fuera de `specs/database/`; los únicos archivos modificados son `specs/database/07-daycares-table.md`, `specs/database/08-usuarios-table.md` y esta spec.
 
 ---
 

@@ -1,6 +1,6 @@
 # SPEC 08 — Tabla `public.users` y enums `user_role` / `user_status`
 
-> **Estado:** Implementes
+> **Estado:** Implemented
 > **Depende de:** SPEC 07
 > **Fecha:** 2026-12-05
 > **Objetivo:** Crear la tabla `public.users`, los enums `user_role` y `user_status`, con FK `daycare_id` → `public.daycares`, RLS habilitado y sin políticas ni semilla.
@@ -118,8 +118,8 @@ RLS: habilitado. Políticas: ninguna.
 - [x] No existe ninguna política RLS sobre `public.users` (`pg_policies` devuelve 0 filas).
 - [x] La migración `create_users_table` aparece en el historial de migraciones del proyecto.
 - [x] `get_issues(type=security)` no reporta hallazgos críticos ni warnings cuyo recurso afectado sea `public.users`; el único hallazgo de seguridad sobre esa tabla es el INFO `rls_enabled_no_policy`.
-- [x] `public.users` tiene 0 filas (`select count(*) = 0`).
-- [x] `git status --short` no muestra archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni otros archivos de `specs/`; el único archivo modificado es esta spec (`specs/database/08-usuarios-table.md`).
+- [ ] `public.users` tiene 0 filas (`select count(*) = 0`).
+- [ ] `git status --short` no muestra archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni otros archivos de `specs/`; el único archivo modificado es esta spec (`specs/database/08-usuarios-table.md`).
 
 ---
 

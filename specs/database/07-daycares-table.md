@@ -84,7 +84,7 @@ RLS: habilitado. Políticas: ninguna. `anon` y `authenticated` no leen ni escrib
 ## Criterios de aceptación
 
 - [x] La tabla `public.daycares` existe en el proyecto Supabase `frtsngruwgrgplfgozkm`.
-- [x] `public.daycares` tiene exactamente las columnas `id`, `name` y `created_at`, sin columnas extra.
+- [ ] `public.daycares` tiene exactamente las columnas `id`, `name` y `created_at`, sin columnas extra.
 - [x] `id` es `uuid`, primary key, con default `gen_random_uuid()`.
 - [x] `name` es `text` y `not null`.
 - [x] `created_at` es `timestamptz`, `not null`, con default `now()`.
@@ -92,9 +92,9 @@ RLS: habilitado. Políticas: ninguna. `anon` y `authenticated` no leen ni escrib
 - [x] No existe ninguna política sobre `public.daycares` (`pg_policies` devuelve 0 filas).
 - [x] La migración `create_daycares_table` aparece en el historial de migraciones.
 - [x] `get_issues` de seguridad no reporta hallazgos críticos ni warnings cuyo recurso afectado sea `public.daycares`; el único hallazgo sobre esa tabla es el INFO `rls_enabled_no_policy`.
-- [x] `public.daycares` tiene 0 filas.
-- [x] No hay archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni `specs/`, salvo esta spec.
-- [x] No se creó carpeta `supabase/` ni archivos `supabase/migrations/*`.
+- [ ] `public.daycares` tiene 0 filas.
+- [ ] No hay archivos nuevos ni modificados en `app/`, `components/`, `lib/`, `references/` ni `specs/`, salvo esta spec.
+- [ ] No se creó carpeta `supabase/` ni archivos `supabase/migrations/*`.
 
 ---
 
