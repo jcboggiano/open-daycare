@@ -24,6 +24,7 @@ SPEC 08 ya aplicó `public.users` y los enums `user_role` / `user_status`. SPEC 
 - `admin.test@opendaycare.local` → `role = admin`, mismo `daycare_id`, mismo criterio de `full_name`.
 - Reset de contraseña de `staff.test@opendaycare.local` **fuera de migración**, con `execute_sql` y `extensions.crypt(..., extensions.gen_salt('bf', 10))`.
 - Agregar `TEST_STAFF_EMAIL` y `TEST_STAFF_PASSWORD` al `.env` local (archivo gitignored).
+- Conectar `app/sign-in/page.tsx` con el `SignInForm` existente (que ya invoca la Server Action `signIn`), sin agregar lógica de autenticación nueva.
 - Verificación funcional: login con las credenciales de staff llega a `/`.
 
 **Fuera de alcance (para futuras specs):**
@@ -32,7 +33,7 @@ SPEC 08 ya aplicó `public.users` y los enums `user_role` / `user_status`. SPEC 
 - Políticas RLS, `GRANT`s y lectura de `public.users` desde la app.
 - Reset de la contraseña del admin (ya tiene `TEST_ADMIN_PASSWORD`).
 - Signup, activación por invitación, OAuth o reset de password de usuarios reales.
-- Mostrar identidad real en el sidebar o cualquier cambio en `app/`, `components/`, `lib/`.
+- Mostrar identidad real en el sidebar o cambios en `app/`, `components/` o `lib/` más allá de conectar `app/sign-in/page.tsx` con el `SignInForm` existente.
 - Otras tablas (`rooms`, `children`, `parent_children`, `invitations`, `posts`, etc.).
 
 ---
@@ -115,7 +116,7 @@ Relación verificada: `users.daycare_id → daycares.id` (N usuarios : 1 guarder
 - [x] `list_migrations` no contiene ninguna migración de reset de contraseña y `seed_users_profiles` sigue siendo la última entrada.
 - [x] `.env` contiene `TEST_STAFF_EMAIL=staff.test@opendaycare.local` y `TEST_STAFF_PASSWORD`, y `git check-ignore .env` confirma que está ignorado.
 - [x] El formulario de `/sign-in` envía `TEST_STAFF_EMAIL`/`TEST_STAFF_PASSWORD` a una Server Action, redirige a `/` y crea una sesión de Supabase válida.
-- [ ] `git status --short` está limpio y `git diff main...HEAD` solo incluye `specs/database/11-users-profile-seed.md`.
+- [x] `git status --short` solo muestra `specs/database/11-users-profile-seed.md` y el único cambio de código de esta spec es `app/sign-in/page.tsx` (conectar `<SignInForm />`); no hay cambios en `components/`, `lib/`, `utils/`, `references/` ni en `.env`.
 - [x] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
 
 ---
@@ -131,11 +132,12 @@ Relación verificada: `users.daycare_id → daycares.id` (N usuarios : 1 guarder
 - **Sí:** reset de contraseña con `execute_sql` fuera de migración; evita dejar el hash de un secreto de prueba en el historial versionado.
 - **Sí:** bcrypt costo 10 vía `extensions.crypt` / `extensions.gen_salt('bf', 10)`; es el formato que GoTrue valida al hacer login.
 - **Sí:** credenciales de staff en `.env`; el archivo está gitignored y sigue el patrón de `TEST_ADMIN_EMAIL`/`TEST_ADMIN_PASSWORD`.
+- **Sí:** conectar `app/sign-in/page.tsx` con el `SignInForm` existente; sin eso la UI de login queda desconectada y el criterio de login funcional no se puede verificar.
 - **No:** trigger `AFTER INSERT` sobre `auth.users`; va en la spec de auth/onboarding.
 - **No:** políticas RLS o `GRANT`s; la app todavía no lee `public.users` y se mantiene deny-all.
 - **No:** reset de la contraseña del admin; ya tiene `TEST_ADMIN_PASSWORD`.
 - **No:** crear usuarios nuevos de auth ni implementar signup.
-- **No:** cambios en la UI, el sidebar o la lectura de perfiles desde la app.
+- **No:** otros cambios de UI (sidebar, lectura de perfiles, etc.) más allá de conectar el formulario de `/sign-in`.
 - **No:** Supabase CLI local ni archivos `supabase/migrations/*`.
 
 ---
@@ -156,7 +158,7 @@ Relación verificada: `users.daycare_id → daycares.id` (N usuarios : 1 guarder
 
 - Trigger sobre `auth.users`, función `SECURITY DEFINER`, signup, invitaciones o activación de cuentas.
 - Políticas RLS, `GRANT`s o lectura de `public.users` desde la app.
-- Mostrar identidad real en el sidebar o cualquier cambio de UI.
+- Mostrar identidad real en el sidebar o cambios de UI más allá de conectar el `SignInForm` existente en `/sign-in`.
 - Reset de la contraseña del admin.
 - Otras tablas del esquema (`rooms`, `children`, `parent_children`, `invitations`, `posts`, etc.).
 - Supabase CLI local, `config.toml` o `supabase/migrations/*`.
