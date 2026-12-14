@@ -114,8 +114,8 @@ Relación verificada: `users.daycare_id → daycares.id` (N usuarios : 1 guarder
 - [x] `encrypted_password` del staff es un hash bcrypt válido (prefijo `$2`, 60 caracteres) y `POST /auth/v1/token?grant_type=password` autentica con `TEST_STAFF_EMAIL`/`TEST_STAFF_PASSWORD` de `.env`.
 - [x] `list_migrations` no contiene ninguna migración de reset de contraseña y `seed_users_profiles` sigue siendo la última entrada.
 - [x] `.env` contiene `TEST_STAFF_EMAIL=staff.test@opendaycare.local` y `TEST_STAFF_PASSWORD`, y `git check-ignore .env` confirma que está ignorado.
-- [ ] El formulario de `/sign-in` envía `TEST_STAFF_EMAIL`/`TEST_STAFF_PASSWORD` a una Server Action, redirige a `/` y crea una sesión de Supabase válida.
-- [x] `git status --short` está limpio y `git diff main...HEAD` solo incluye `specs/database/11-users-profile-seed.md`.
+- [x] El formulario de `/sign-in` envía `TEST_STAFF_EMAIL`/`TEST_STAFF_PASSWORD` a una Server Action, redirige a `/` y crea una sesión de Supabase válida.
+- [ ] `git status --short` está limpio y `git diff main...HEAD` solo incluye `specs/database/11-users-profile-seed.md`.
 - [x] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
 
 ---
