@@ -101,22 +101,22 @@ Relación verificada: `users.daycare_id → daycares.id` (N usuarios : 1 guarder
 
 ## Criterios de aceptación
 
-- [ ] `public.users` existe con las 10 columnas de SPEC 08 y los enums `user_role` (`staff,parent,admin`) y `user_status` (`pending,active`) con esos valores exactos.
-- [ ] La migración `seed_users_profiles` aparece en el historial de migraciones del proyecto.
-- [ ] `select count(*) from public.users` devuelve exactamente `2`.
-- [ ] Existe una fila con `id` igual al de `auth.users` para `staff.test@opendaycare.local`, `role = staff`, `status = active` y `full_name = 'Staff Test'`.
-- [ ] Existe una fila con `id` igual al de `auth.users` para `admin.test@opendaycare.local`, `role = admin`, `status = active` y `full_name = 'Admin Test'`.
-- [ ] Ambas filas tienen `daycare_id` igual al `id` de la guardería con `name = 'Guardería La Tortuga'`.
-- [ ] Ninguna de las dos filas usó un UUID de guardería hardcodeado (el insert resuelve por `name`).
-- [ ] RLS sigue habilitado en `public.users` y `pg_policies` sigue devolviendo 0 filas.
-- [ ] No existe ningún trigger nuevo sobre `auth.users` ni `public.users`.
-- [ ] Las FKs `users_id_fkey` (→ `auth.users`, ON DELETE CASCADE) y `users_daycare_id_fkey` (→ `public.daycares`) siguen presentes.
-- [ ] `encrypted_password` del staff es un hash bcrypt y `extensions.crypt('<TEST_STAFF_PASSWORD>', encrypted_password) = encrypted_password` es verdadero.
-- [ ] El reset de contraseña no agregó una migración al historial.
-- [ ] `.env` contiene `TEST_STAFF_EMAIL=staff.test@opendaycare.local` y `TEST_STAFF_PASSWORD`, y `git check-ignore .env` confirma que está ignorado.
-- [ ] Login en `/sign-in` con `TEST_STAFF_EMAIL`/`TEST_STAFF_PASSWORD` redirige a `/`.
-- [ ] `git status --short` no muestra cambios en `app/`, `components/`, `lib/`, `utils/`, `references/` ni en `.env`; el único archivo nuevo es esta spec.
-- [ ] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
+- [x] `public.users` existe con las 10 columnas de SPEC 08 y los enums `user_role` (`staff,parent,admin`) y `user_status` (`pending,active`) con esos valores exactos.
+- [x] La migración `seed_users_profiles` aparece en el historial de migraciones del proyecto.
+- [x] `select count(*) from public.users` devuelve exactamente `2`.
+- [x] Existe una fila con `id` igual al de `auth.users` para `staff.test@opendaycare.local`, `role = staff`, `status = active` y `full_name = 'Staff Test'`.
+- [x] Existe una fila con `id` igual al de `auth.users` para `admin.test@opendaycare.local`, `role = admin`, `status = active` y `full_name = 'Admin Test'`.
+- [x] Ambas filas tienen `daycare_id` igual al `id` de la guardería con `name = 'Guardería La Tortuga'`.
+- [x] La sentencia INSERT de `seed_users_profiles` resuelve `daycare_id` con `join public.daycares d on d.name = 'Guardería La Tortuga'` y no contiene ningún UUID literal de guardería.
+- [x] RLS sigue habilitado en `public.users` y `pg_policies` sigue devolviendo 0 filas.
+- [x] No existe ningún trigger no interno sobre `auth.users` ni `public.users` (`pg_trigger` devuelve 0 filas).
+- [x] Las FKs `users_id_fkey` (→ `auth.users`, ON DELETE CASCADE) y `users_daycare_id_fkey` (→ `public.daycares`) siguen presentes.
+- [x] `encrypted_password` del staff es un hash bcrypt válido (prefijo `$2`, 60 caracteres) y `POST /auth/v1/token?grant_type=password` autentica con `TEST_STAFF_EMAIL`/`TEST_STAFF_PASSWORD` de `.env`.
+- [x] `list_migrations` no contiene ninguna migración de reset de contraseña y `seed_users_profiles` sigue siendo la última entrada.
+- [x] `.env` contiene `TEST_STAFF_EMAIL=staff.test@opendaycare.local` y `TEST_STAFF_PASSWORD`, y `git check-ignore .env` confirma que está ignorado.
+- [ ] El formulario de `/sign-in` envía `TEST_STAFF_EMAIL`/`TEST_STAFF_PASSWORD` a una Server Action, redirige a `/` y crea una sesión de Supabase válida.
+- [x] `git status --short` está limpio y `git diff main...HEAD` solo incluye `specs/database/11-users-profile-seed.md`.
+- [x] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
 
 ---
 
