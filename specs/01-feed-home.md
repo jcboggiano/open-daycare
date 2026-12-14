@@ -1,6 +1,6 @@
 # SPEC 01 — Home: feed estático de OpenDayCare
 
-> **Estado:** Implementado
+> **Estado:** Implementado 
 > **Depende de:** —
 > **Fecha:** 2026-11-21
 > **Objetivo:** Reemplazar la home por la pantalla Feed del mockup con estilos visualmente idénticos y copy en inglés, sin autenticación ni base de datos.
