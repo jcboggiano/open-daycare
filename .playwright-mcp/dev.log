@@ -3,18 +3,9 @@
 > next dev
 
 ▲ Next.js 16.4.6 (Turbopack)
-- Local:         http://localhost:3000
-- Network:       http://192.168.1.35:3000
+- Local:         http://localhost:3001
+- Network:       http://192.168.1.35:3001
 - Environments: .env
-✓ Ready in 1692ms
-✓ Running next.config.ts took 160ms
-- Cache Components enabled
-- Partial Prefetching enabled
-- Experiments (use with caution):
-  ✓ agentFeedback
-
- GET /sign-in 200 in 3.5s (next.js: 2.9s, proxy.ts: 445ms, application-code: 149ms)
- GET /sign-in 200 in 221ms (next.js: 21ms, proxy.ts: 24ms, application-code: 177ms)
- GET /sign-in 200 in 268ms (next.js: 111ms, proxy.ts: 24ms, application-code: 133ms)
- GET /sign-in 200 in 272ms (next.js: 24ms, proxy.ts: 23ms, application-code: 225ms)
- GET / 200 in 386ms (next.js: 190ms, proxy.ts: 25ms, application-code: 171ms)
+✓ Ready in 975ms
+✓ Running next.config.ts took 71ms
+[?25h
