@@ -1,6 +1,6 @@
 # SPEC 12 — Cierre de sesión desde el sidebar
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 03
 > **Fecha:** 2026-12-14
 > **Objetivo:** Hacer funcional el ícono de cerrar sesión del `Sidebar` conectándolo al `POST /auth/signout` existente, sin restricción de rol.

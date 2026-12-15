@@ -1,6 +1,6 @@
 # SPEC 06 — Crear publicación: modal desde el sidebar y el feed
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 01, SPEC 02
 > **Fecha:** 2026-12-04
 > **Objetivo:** Abrir un modal de "nueva publicación" desde el botón "New post" del sidebar y el composer del feed, con destinatario, tipo, descripción obligatoria y fotos estáticas, que se cierra sin persistir.

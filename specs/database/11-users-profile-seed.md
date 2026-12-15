@@ -1,6 +1,6 @@
 # SPEC 11 — Perfiles en `public.users` para los usuarios de prueba (staff y admin)
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 08, SPEC 10
 > **Fecha:** 2026-12-13
 > **Objetivo:** Verificar `public.users` y sus enums y sembrar los perfiles de `staff.test` y `admin.test` en la guardería «Guardería La Tortuga», dejando al staff con credenciales de prueba en `.env`.
