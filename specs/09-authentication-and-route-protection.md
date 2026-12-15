@@ -1,6 +1,6 @@
 ﻿# SPEC 09 — Autenticación email/password, roles y protección de rutas
 
-> **Estado:** Approved
+> **Estado:** Implemented
 > **Depende de:** SPEC 03, SPEC 08, SPEC 11
 > **Fecha:** 2026-12-14
 > **Objetivo:** Completar el login real email/password contra Supabase y proteger rutas por sesión y rol (staff/admin) con RLS self-select, perfiles de prueba y pantalla 403.
@@ -105,23 +105,23 @@ Convenciones:
 
 ## Criterios de aceptación
 
-- [ ] `staff.test` inicia sesión en `/sign-in` y accede a `/`, `/children` y `/children/[id]`.
-- [ ] `admin.test` inicia sesión y accede a las mismas rutas protegidas.
-- [ ] `parent.test` inicia sesión y es redirigido a `/forbidden` al intentar `/`.
-- [ ] Un usuario con `status = pending` o sin fila en `public.users` es redirigido a `/forbidden`.
-- [ ] Un usuario anónimo que visita `/`, `/children`, `/children/[id]` o `/forbidden` es redirigido a `/sign-in`.
-- [ ] Un usuario `staff`/`admin` autenticado que visita `/sign-in` o `/activate` es redirigido a `/`.
-- [ ] Un usuario `parent` autenticado que visita `/sign-in` o `/activate` es redirigido a `/forbidden`.
-- [ ] `/forbidden` se muestra a usuarios autenticados sin permiso y ofrece un botón de logout funcional.
-- [ ] La protección usa `getUser()` y nunca `getSession()`; no se usa service role en el cliente.
-- [ ] La política `users_select_own` existe y `public.users` tiene `grant select` para `authenticated`.
-- [ ] `public.users` tiene exactamente 3 filas: `staff`, `admin` y `parent`, todas en «Guardería La Tortuga».
-- [ ] El botón de logout del sidebar hace `POST /auth/signout`, cierra la sesión y redirige a `/sign-in`.
-- [ ] `/activate` sigue siendo pública y conserva su UI/copy estático de SPEC 03.
-- [ ] El sidebar sigue mostrando `Caro Giménez` hardcodeado.
-- [ ] Los redirects del middleware preservan las cookies de sesión y no producen bucles.
-- [ ] `.env` contiene `TEST_PARENT_EMAIL` y `TEST_PARENT_PASSWORD`, y `git check-ignore .env` confirma que está ignorado.
-- [ ] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
+- [x] `staff.test` inicia sesión en `/sign-in` y accede a `/`, `/children` y `/children/[id]`.
+- [x] `admin.test` inicia sesión y accede a las mismas rutas protegidas.
+- [x] `parent.test` inicia sesión y es redirigido a `/forbidden` al intentar `/`.
+- [x] Un usuario con `status = pending` o sin fila en `public.users` es redirigido a `/forbidden`.
+- [x] Un usuario anónimo que visita `/`, `/children`, `/children/[id]` o `/forbidden` es redirigido a `/sign-in`.
+- [x] Un usuario `staff`/`admin` autenticado que visita `/sign-in` o `/activate` es redirigido a `/`.
+- [x] Un usuario `parent` autenticado que visita `/sign-in` o `/activate` es redirigido a `/forbidden`.
+- [x] `/forbidden` se muestra a usuarios autenticados sin permiso y su botón hace `POST /auth/signout`, cierra la sesión y redirige a `/sign-in`.
+- [x] La protección usa `getUser()` y nunca `getSession()`; no se usa service role en el cliente.
+- [x] La política `users_select_own` existe y `public.users` tiene `grant select` para `authenticated`.
+- [x] `public.users` tiene exactamente 3 filas: `staff`, `admin` y `parent`, todas en «Guardería La Tortuga».
+- [x] El botón de logout del sidebar hace `POST /auth/signout`, cierra la sesión y redirige a `/sign-in`.
+- [x] `/activate` sigue siendo pública y conserva su UI/copy estático de SPEC 03.
+- [x] El sidebar sigue mostrando `Caro Giménez` hardcodeado.
+- [x] Los redirects del middleware preservan las cookies de sesión y no producen bucles.
+- [x] `.env` contiene `TEST_PARENT_EMAIL` y `TEST_PARENT_PASSWORD`, y `git check-ignore .env` confirma que está ignorado.
+- [x] `npx tsc --noEmit`, `npx eslint app components lib utils` y `npm run build` pasan.
 
 ---
 
