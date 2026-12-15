@@ -1,5 +1,7 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import CreatePostModal from "@/components/CreatePostModal";
+import SidebarUser from "@/components/SidebarUser";
 
 export type SidebarActive = "feed" | "children";
 
@@ -118,17 +120,9 @@ export default function Sidebar({ active }: { active: SidebarActive }) {
 
       <div className="border-t border-[#ECE0D0] pt-[14px] mt-[10px]">
         <div className="flex items-center gap-[11px] px-2 py-[6px]">
-          <div className="w-[38px] h-[38px] rounded-full bg-[#F2937A] text-white font-display font-semibold text-base flex items-center justify-center shrink-0">
-            C
-          </div>
-          <div className="flex-1 min-w-0">
-            <div className="font-extrabold text-[14px] text-[#3F362E]">
-              Caro Giménez
-            </div>
-            <div className="text-[12px] text-[#A89A8B]">
-              Teacher · Sun Room
-            </div>
-          </div>
+          <Suspense fallback={<SidebarUserFallback />}>
+            <SidebarUser />
+          </Suspense>
           <form action="/auth/signout" method="post" className="shrink-0">
             <button
               type="submit"
@@ -153,5 +147,17 @@ export default function Sidebar({ active }: { active: SidebarActive }) {
         </div>
       </div>
     </aside>
+  );
+}
+
+function SidebarUserFallback() {
+  return (
+    <>
+      <div className="w-[38px] h-[38px] rounded-full bg-[#F6ECDF] shrink-0" />
+      <div className="flex-1 min-w-0">
+        <div className="h-[14px] w-[92px] rounded bg-[#F6ECDF]" />
+        <div className="h-[12px] w-[56px] rounded bg-[#F6ECDF] mt-1" />
+      </div>
+    </>
   );
 }
